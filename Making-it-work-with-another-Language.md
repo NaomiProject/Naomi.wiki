@@ -2,7 +2,7 @@ If you want to change language (default is English en-US)
 
 - sudo apt-get install gettext
 
-- in J2 folder ('cd /home/pi/Jasper2fork') make './msgfmt.sh' to compile all the .po files in .mo files 
+- in Jasper2fork folder ('cd /home/pi/Jasper2fork') make './msgfmt.sh' to compile all the .po files in .mo files 
 
 - modify the profile.yml (
     - in home/pi (type 'cd')
