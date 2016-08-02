@@ -4,7 +4,7 @@ This file is located at ~/.jasper/profile.yml
 
 
 ```
-#J2 and jasper-dev branch profile.yml full example.
+# Jasper2fork and jasper-dev branch profile.yml full example.
 # Celluar Carrier http://www.emailtextmessages.com for more info exampl is Verizon.
 carrier: vtext.com
 # First name how the computer will address you
@@ -49,10 +49,10 @@ witai-stt:
 # uncomment to use
 #audio_engine: pyaudio
 
-#Mic configuration
+#Mic configuration Log output will show options
 #input_device:
 
-#Speak out configuration
+#Speak out configuration Log output will show options
 #output_device:
 
 # Wolfram Alpha Integration
