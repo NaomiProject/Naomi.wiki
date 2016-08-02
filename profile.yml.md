@@ -27,9 +27,11 @@ prefers_email: false
 # Time zone so when you ask for the time it tells you correctly
 timezone: America/Denver
 
+# You can only use one stt_passive_engine
 # Passive engine configuration (keyword detection)
 #stt_passive_engine: x
 
+# You can only use one stt_engine at a time
 # Speech To Text engine with witai-stt example
 stt_engine: witai-stt
 witai-stt:
