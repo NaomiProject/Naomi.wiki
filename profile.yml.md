@@ -1,8 +1,7 @@
 # This is example of the jasper profile.yml.  
 
-It is located at ~/.jasper/profile.yml
+This file is located at ~/.jasper/profile.yml
 
-And this example:
 
 ```
 #J2 and jasper-dev branch profile.yml full example.
