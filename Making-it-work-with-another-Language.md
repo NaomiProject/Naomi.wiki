@@ -1,0 +1,17 @@
+If you want to change language (default is English en-US)
+
+- sudo apt-get install gettext
+
+- in J2 folder ('cd /home/pi/J2') make './msgfmt.sh' to compile all the .po files in .mo files 
+
+- modify the profile.yml (
+    - in home/pi (type 'cd')
+    - ls -a
+    - cd .jasper
+    -make sure that you create the profile.yml via the populate.py in /home/pi/J2/jasper with ls -a
+    -if you already create the profile, do 'nano profile.yml'
+    -and add a line with :
+
+language: your-language (with 1 space) 
+
+available language: deutch 'de-DE', french 'fr-FR'
