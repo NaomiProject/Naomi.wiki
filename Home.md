@@ -1,11 +1,9 @@
- Welcome to the Jasper2fork wiki!
+# Welcome to the Jasper2fork wiki!
 
-We are on Discord because it seems easier.
+We will be using discord.app for our day to day comms on this project.
 
-https://discord.gg/kSnVC9C
+[Discord Link]( https://discord.gg/kSnVC9C)
 
-This wiki will try to pickup where the original Jasper wiki leaves off.
+Please look around and see what you can do to help, if nothing else create an issue of what you think needs help.  This too is helping.
 
-
-
-So the hopes for this wiki is that we are all contributing to it. 
+Moving into the the how to of this:   <To be continued....>
