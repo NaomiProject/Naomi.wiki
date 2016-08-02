@@ -1,6 +1,10 @@
 # Welcome to the Jasper2fork wiki!
 
-This fork is to continue the fine work of the Jasper original developers. My personal hope is to one day merge everything back with the original project.  Until then this is where I will play.
+This fork is to continue the fine work of the Jasper original developers from their jasper-dev branch. 
+
+My personal hope is to one day merge everything back with the original project.  
+
+Until then this is where I will play.
 
 
 
