@@ -7,6 +7,7 @@ This file is located at ~/.jasper/profile.yml
 # Jasper2fork and jasper-dev branch profile.yml full example.
 # Celluar Carrier http://www.emailtextmessages.com for more info exampl is Verizon.
 carrier: vtext.com
+
 # First name how the computer will address you
 first_name: Yourname
 # Last or Surname
@@ -15,9 +16,11 @@ last_name: Yourlastname
 # Warning GMAIL CONFIG IS UNSECURE PLAIN TEXT STORED PASSWORD
 gmail_address: email@gmail.com
 gmail_password: xxxxxxxx
+
 # This for weather forecast can acces City or zipcode
 weather:
   location: 'POSTALCODE'
+
 # Phone number you can receive text messages on.  
 phone_number: 'xxxxxxxxxxx'
 
