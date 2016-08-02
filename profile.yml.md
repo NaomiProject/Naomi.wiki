@@ -1,4 +1,4 @@
-# This is example of the jasper profile.yml.  
+# This is full example of the jasper profile.yml
 
 This file is located at ~/.jasper/profile.yml
 
