@@ -1,7 +1,8 @@
 ## Here is information on the marytts hosted at marytts.chrobi.me.
 
 
-## Supported Languages
+## Supported Languages I am working on getting a server with enough memory to run all of languages.
+
 
 ### English
 
