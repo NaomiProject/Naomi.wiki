@@ -8,4 +8,49 @@
 
 ### Now you should have a folder called marytts that you can cd into.
 
-4. ```cd marytts```
+4. ```cd marytts-installer-5.1.2```
+5. ```./marytts```
+
+### Now you should be able to test the system
+Open a web browser and go to ```http://<ip_of_tts_server>:59125```
+
+### Next install your language of choice
+This [page](https://github.com/chrobione/Jasper2fork/wiki/Public-MaryTTS-Server) shows a list of all the languages and voices.
+
+To install all of the voices type the following ```~/marytts-installer-5.1.2/marytts install``` 
+
+Or to install a single voice  type the following ```~/marytts-installer-5.1.2/marytts install:cmu-slt```
+
+Replacing the letters after ```:``` with your choice.  
+
+**Hint: the bold words from [this wiki page](https://github.com/chrobione/Jasper2fork/wiki/Public-MaryTTS-Server) are the choices** 
+
+Now you need to update your ~/.jasper/profile.yml:
+**Hint: the bold words from [this wiki page](https://github.com/chrobione/Jasper2fork/wiki/Public-MaryTTS-Server) are the voice selections**
+```
+# Text To Speech Config default is espeak-tts
+# uncomment to use
+tts_engine: mary-tts
+
+mary-tts:
+  server: 'yourserverip'
+  port: '59125'
+  language: 'en_US'
+  voice: 'cmu-slt-hsmm'
+
+```
+
+chrobi.me public server config
+
+```
+# Text To Speech Config default is espeak-tts
+# uncomment to use
+tts_engine: mary-tts
+
+mary-tts:
+  server: 'mary-tts'
+  port: '59125'
+  language: 'en_US'
+  voice: 'cmu-slt-hsmm'
+
+```
