@@ -17,13 +17,11 @@ Please look around and see what you can do to help, if nothing else create an is
 
 Moving into the the how to of this:
 
-So the easiest way to get this up and going is by downloading the image posted by MattCurry.  Before I was banned I made mirrors for the community to download. 
-
-Here are the direct links:
-
-### USA 
+So the easiest way to get this up and going is by downloading the image posted by MattCurry.  Before I was banned I made mirrors for the community to download. These mirrors are still active. As well as there are two dedicated seeds for the torrent.
 
 
-### UK
+### [USA](https://files.chrobi.me) 
+
+### [UK](https://londonfiles.chrobi.me/)
 
    **To be continued....**
