@@ -1,8 +1,6 @@
 ## Here is information on the marytts hosted at marytts.chrobi.me.
 
-
-## Supported Languages I am working on getting a server with enough memory to run all of languages.
-
+Supported Languages:
 
 ### English
 
@@ -12,11 +10,11 @@
 
 **cmu-slt-hsmm**	A female US English hidden semi-Markov model voice, built from recordings provided by Carnegie Mellon University
 
+**cmu-rms-hsmm**	A male US English hidden semi-Markov model voice, built from recordings provided by Carnegie Mellon University
+
 **dfki-obadiah**	A male British English expressive unit selection voice: Gloomy Obadiah
 
 **dfki-obadiah-hsmm**	A male British English hidden semi-Markov model voice
-
-**cmu-rms-hsmm**	A male US English hidden semi-Markov model voice, built from recordings provided by Carnegie Mellon University
 
 **dfki-poppy**	A female British English expressive unit selection voice: Cheerful Poppy
 
@@ -75,7 +73,7 @@ styles "happy", "sad", "angry", and "poker"
 
 **voxforge-ru-nsh**	Russian male voice kindly made available by Nickolay V. Shmyrev
 
-### Unknown but available for use
+### Telugu
 
 **cmu-nk**	A female Telugu unit selection voice built from voice recordings provided by IIIT Hyderabad and Carnegie Mellon University
 
