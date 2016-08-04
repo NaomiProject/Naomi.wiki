@@ -19,8 +19,9 @@ Moving into the the how to of this:
 
 So the easiest way to get this up and going is by downloading the image posted by MattCurry.
 
-Before I was banned I made mirrors for the community to download. These mirrors are still active. 
-The torrent has two dedicated seeds on the servers hosted at Digital Ocean.
+Before I was banned I made mirrors for the community to download from with out having another program. 
+These mirrors are still active. 
+The torrent has two dedicated seeds on the same servers hosting the direct downloads at Digital Ocean.
 
 
 ### [USA](https://files.chrobi.me) 
