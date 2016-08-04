@@ -18,6 +18,19 @@ I am guessing you can get away with 2gb if your only loading a couple of the voi
 ### Now you should be able to test the system
 Open a web browser and go to ```http://<ip_of_tts_server>:59125```
 
+
+### Oneliner to do a **Full LOAD LANGUAGE SUPPORT** 
+
+Check with wiki and marytts for complete list of language support.
+
+Make sure you are root with the # on the terminal. 
+
+Otherwise use ```sudo su``` 
+
+Then this:
+
+```add-apt-repository ppa:webupd8team/java -Y && apt update && apt install -Y oracle-java8-installer unzip build-essential git && wget http://mary.dfki.de/download/5.1.2/marytts-installer-5.1.2.zip && unzip marytts-installer-5.1.2.zip && marytts-installer-5.1.2/marytts install ```
+
 ### Next install your language of choice
 This [page](https://github.com/chrobione/Jasper2fork/wiki/Public-MaryTTS-Server) shows a list of all the languages and voices.
 
