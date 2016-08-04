@@ -48,7 +48,7 @@ chrobi.me public server config
 tts_engine: mary-tts
 
 mary-tts:
-  server: 'mary-tts'
+  server: 'marytts.chrobi.me'
   port: '59125'
   language: 'en_US'
   voice: 'cmu-slt-hsmm'
