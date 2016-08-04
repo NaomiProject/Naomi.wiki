@@ -1,8 +1,10 @@
-## This is how to make marytts server for your own use.
+## This is how to make a marytts server for your own use.
 
 ### Public tts server config is 4 procs @2.13ghz Xeon with 8GB of RAM.
 
 It is currently only using about 3GB with all languages loaded.
+
+I am guessing you can get away with 2gb if your only loading a couple of the voice types.
 
 1. Installed and updated ubuntu 16.04 server.
 2. ```sudo add-apt-repository ppa:webupd8team/java -Y && apt update && apt install oracle-java8-installer unzip build-essential git -Y```
