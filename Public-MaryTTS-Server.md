@@ -1,6 +1,6 @@
-## Here is information on the marytts hosted at marytts.chrobi.me.
+### Public Marytts testing server.
 
-Use the following to help configure your profile.yml.
+Use the following to help configure your profile.yml to use this tts server.
 
 **unsecure(http) to the server:**
 
