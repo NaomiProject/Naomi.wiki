@@ -33,7 +33,7 @@ Replacing the letters after ```:``` with your choice.
 **Hint: the bold words from [this wiki page](https://github.com/chrobione/Jasper2fork/wiki/Public-MaryTTS-Server) are the choices** 
 
 
-### Oneliner -close- to do a **Full LOAD LANGUAGE SUPPORT** 
+### -well close to- Oneliner  to do a **Full LOAD LANGUAGE SUPPORT** 
 
 Check with wiki and marytts for complete list of language support.
 
@@ -43,9 +43,9 @@ Otherwise use ```sudo su```
 
 Then this:
 
-```add-apt-repository -y ppa:webupd8team/java && apt update && apt install -y oracle-java8-installer unzip build-essential git && exit 
+```add-apt-repository -y ppa:webupd8team/java && apt update && apt install -y oracle-java8-installer unzip build-essential git && exit '''
 
-wget http://mary.dfki.de/download/5.1.2/marytts-installer-5.1.2.zip && unzip marytts-installer-5.1.2.zip && marytts-installer-5.1.2/marytts install ```
+''wget http://mary.dfki.de/download/5.1.2/marytts-installer-5.1.2.zip && unzip marytts-installer-5.1.2.zip && cd marytts-installer-5.1.2 && ./marytts install ```
 
 
 Now you need to update your ~/.jasper/profile.yml:
