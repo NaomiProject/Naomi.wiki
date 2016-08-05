@@ -1,6 +1,8 @@
 ## Here is information on the marytts hosted at marytts.chrobi.me.
 
-profile.yml example to connect unsecure(http) to the server:
+Use the following to help configure your profile.yml.
+
+**unsecure(http) to the server:**
 
 ```
 # Text To Speech Config default is espeak-tts
@@ -12,6 +14,14 @@ mary-tts:
   language: 'en_US'
   voice: 'cmu-slt-hsmm'
 ```
+
+**Better-Secured(https) to the server:**
+
+```
+Coming Soon (code base update required).
+```
+
+
 Supported Languages:
 
 ### English
