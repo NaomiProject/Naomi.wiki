@@ -1,5 +1,17 @@
 ## Here is information on the marytts hosted at marytts.chrobi.me.
 
+profile.yml example to connect unsecure(http) to the server:
+
+```
+# Text To Speech Config default is espeak-tts
+tts_engine: mary-tts
+
+mary-tts:
+  server: 'marytts.chrobi.me'
+  port: '59125'
+  language: 'en_US'
+  voice: 'cmu-slt-hsmm'
+```
 Supported Languages:
 
 ### English
