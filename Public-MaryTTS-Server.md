@@ -22,7 +22,7 @@ Coming Soon (code base update required).
 ```
 
 
-Supported Languages:
+Supported Languages **BOLD ARE CHOICES FOR profile.yml**:
 
 ### English
 
