@@ -36,7 +36,8 @@ timezone: America/Denver
 
 # You can only use one stt_engine at a time
 # Speech To Text engine with witai-stt example
-stt_engine: witai-stt
+active_stt:
+  engine: witai-stt
 witai-stt:
   access_token:    X
 
