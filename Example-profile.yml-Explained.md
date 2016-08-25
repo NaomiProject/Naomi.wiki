@@ -55,11 +55,11 @@ witai-stt:
 # uncomment to use
 #audio_engine: pyaudio
 
-#Mic configuration Log output will show options
-#input_device:
-
-#Speak out configuration Log output will show options
-#output_device:
+#Audio setup
+#audio:
+#  input_device: default
+#  input_samplerate: 16000
+#  output_device: default
 
 # Wolfram Alpha Integration
 #keys:
