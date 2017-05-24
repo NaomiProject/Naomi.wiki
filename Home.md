@@ -2,9 +2,9 @@
 
 This fork is to continue the fine work of the Jasper original developers from their jasper-dev branch.
 
-My personal hope is to one day merge everything back with the original project.  
+Our hope is to one day merge everything back with the original project.  
 
-Until then this is where I will play.
+Until then this is where we will play.
 
 
 # Comms INFO:
@@ -24,7 +24,7 @@ These mirrors are still active.
 The torrent currently has two dedicated seeders on the same servers hosting the direct https downloads at Digital Ocean.
 
 
-### [USA](https://files.chrobi.me)
+### [USA](https://files.chrobi.me) 
 
 ### [UK](https://londonfiles.chrobi.me/)
 
