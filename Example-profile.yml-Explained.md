@@ -1,7 +1,7 @@
 # This is full example of the jasper profile.yml
 
 This file is located at ~/.jasper/profile.yml
-
+You can edit it using ```sudo nano ~/.jasper/profile.yml```
 
 ```
 # Jasper2fork and jasper-dev branch profile.yml full example.
@@ -17,7 +17,7 @@ last_name: Yourlastname
 gmail_address: email@gmail.com
 gmail_password: xxxxxxxx
 
-# This for weather forecast can acces City or zipcode
+# This for weather forecast can acces City or zipcode, this service is only availlable in the US
 weather:
   location: 'POSTALCODE'
 
