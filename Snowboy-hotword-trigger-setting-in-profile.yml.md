@@ -1,0 +1,1 @@
+# How to configure Snowboy hotword detection engine in profile.yml 
