@@ -1,4 +1,4 @@
-# How To Change Jasper2fork Default Language: 
+# How To Change Jasper2fork Default Language manually: 
 
 On jasper, default language is English en-US
 
@@ -12,7 +12,7 @@ On jasper, default language is English en-US
 
 3. Launch the following command, that compile every .po files 
 
-- `./msgfmt.sh`
+- `./compile_translations.py`
 
 4. Modify the profile.yml to change your language
 
