@@ -25,7 +25,7 @@ Jasper provide support for numerous engines:
 
 ## Setup TTS  in `~/.jasper/profile.yml`
 
-if you have a profile.yml file, edit it with any text editor (Nano, Atom, VS code ...) copy the line of the speech To Text engine you want to use and add your token if needed
+if you have a profile.yml file, edit it with any text editor (Nano, Atom, VS code ...) copy the line of *the* Speech To Text engine you want to use and add your token if needed.
 
 To edit it with nano (installed by default on Raspbian for Raspberry Pi), using SSH connection:
 
@@ -60,7 +60,7 @@ tts_engine: mstranslator-tts
 tts_engine: festival-tts
 
 festival-tts:
-  voice: <Voice_you_want_to_use_for_festival>
+  voice: 'Voice_you_want_to_use_for_festival'
 
 ```
 
@@ -105,7 +105,7 @@ tts_engine: pico-tts
 tts_engine: flite-tts
 
 flite-tts: 
-  voice: <voice_you_want_to_use>
+  voice: 'voice_you_want_to_use'
 
 ```
 
@@ -123,10 +123,10 @@ MaryTTS is too heavy and memory-hungry to be installed on a Raspberry Pi, to use
 tts_engine: mary-tts
 
 mary-tts:
-  server: 'YOUR_MARY_SERVER_LINK'  
-  port: 'YOUR_MARY_SERVER_PORT'
-  language: 'YOUR_LANGUAGE' # en_US by default 
-  voice: '<voice_you_want_to_use>'
+  server: 'your_mary_server_link'  
+  port: 'your_mary_server_port'
+  language: 'your_language' # en_US by default 
+  voice: 'voice_you_want_to_use'
 
 ```
 
@@ -150,8 +150,8 @@ tts_engine: osx-tts
 tts_engine: cereproc-tts
 
 cereproc-tts:
-  account_id: <your_account_id>
-  password:  <cereproc_server_password>
-  voice: <voice_you_want_to_use>
+  account_id: 'your_account_id'
+  password:  'cereproc_server_password'
+  voice: 'voice_you_want_to_use'
 
 ```
