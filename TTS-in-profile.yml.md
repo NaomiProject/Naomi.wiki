@@ -150,6 +150,7 @@ tts_engine: osx-tts
 tts_engine: cereproc-tts
 
 cereproc-tts:
+  account_id: <your_account_id>
   password:  <cereproc_server_password>
   voice: <voice_you_want_to_use>
 
