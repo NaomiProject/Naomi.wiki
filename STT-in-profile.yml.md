@@ -8,8 +8,7 @@
 
 *What's a STT ?*
 
-STT, for Speech To Text, is a computer program that can analyse voice recording and find out word and sentences said, 
-it's kind of like the ears of Jasper
+STT, for Speech To Text, is a computer program that can analyze voice recording and find out word and sentences said, it's somehow the ears of Jasper.
 
 With **Jasper**, you have access to differents Speech To Text engines:
 
@@ -23,9 +22,9 @@ With **Jasper**, you have access to differents Speech To Text engines:
   - [Julius](http://julius.osdn.jp/en_index.php)
   - [Kaldi](http://kaldi-asr.org/) 
 
-For accuary and really good undestanding, online solutions are better
+For accuracy and really good undestanding, online solutions are better
 
-For privacy reasons and use Jasper without internet access, we recommend to use offline solutions
+For privacy reasons and to use Jasper without internet access, we recommend to use offline solutions
 
 ## Setup TTS in `~/.jasper/profile.yml`
 
@@ -58,10 +57,10 @@ You'll need a token you can get for free by registering an account on the [Googl
 
 ```
 active_stt: 
-   engine: google-stt
+  engine: google-stt
 
 google-stt:
-    access_token: <your_google_speech_api_key_here>
+  access_token: <your_google_speech_api_key_here>
 ``` 
 #### AT&T STT
 
@@ -69,11 +68,11 @@ You'll need a token you can get for free by registering an account on the [AT&T 
 
 ```
 active_stt: 
-   engine: att-stt
+  engine: att-stt
 
 att-stt:
-    app_key: <your_app_key_here>
-    app_secret: <your_app_secret_here>
+  app_key: <your_app_key_here>
+  app_secret: <your_app_secret_here>
 ``` 
 ### Offline solutions
 
@@ -81,26 +80,29 @@ att-stt:
 
 ###### Install Pocketsphinx
 
-###### Setup profile.yml
+[Here are the steps](https://cmusphinx.github.io/wiki/tutorialpocketsphinx/)
+
+###### Setup `profile.yml`
 
 ```
 active_stt: 
-   engine: pocketsphinx-stt
+  engine: pocketsphinx-stt
 
 #If none, it'll use the default directory instead
 pocketsphinx:
-    hmm_dir: <your_pocketsphinx_vocabulary_model_here>
+  hmm_dir: <your_pocketsphinx_vocabulary_model_here>
 ``` 
 
 #### Julius
 
 ###### Install Julius
 
+[Here are the steps](https://julius.osdn.jp/juliusbook/en/desc_install.html)
 
-###### Setup profile.yml
+###### Setup `profile.yml`
 ```
 active_stt: 
-   engine: julius-stt
+  engine: julius-stt
 
 #If none, it'll use the default directory instead 
 julius:
@@ -112,7 +114,7 @@ julius:
 
 ###### Learn how to setup a kaldi server [here](http://kaldi-asr.org/doc/)
 
-###### Setup profile.yml
+###### Setup `profile.yml`
 
 ```
 active_stt: 
