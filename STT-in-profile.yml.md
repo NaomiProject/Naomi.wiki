@@ -8,7 +8,8 @@
 
 *What's a STT ?*
 
-
+STT, for Speech To Text, is a computer program that can analyse voice recording and find out word and sentences said, 
+it's kind of like the ears of Jasper
 
 With **Jasper**, you have access to differents Speech To Text engines:
 
@@ -26,9 +27,15 @@ For accuary and really good undestanding, online solutions are better
 
 For privacy reasons and use Jasper without internet access, we recommend to use offline solutions
 
-## Setup TTS in ~/.jasper/profile.yml
+## Setup TTS in `~/.jasper/profile.yml`
 
-if you have a profile.yml file, edit it with any text editor (Nano, Atom, VS code ...) copy the line of *the* Text To speech system you want to use and add your token if needed
+if you have a `profile.yml` file, edit it with any text editor (Nano, Atom, VS code ...) copy the line of *the* speech To Text engine you want to use and add your token if needed
+
+To edit it with nano (installed by default on Raspbian for Raspberry Pi), using SSH connection: 
+
+`sudo nano ~/.jasper/profile.yml`
+
+**Need help ? Come talk on [our discord server](https://discord.gg/kSnVC9C)**
 
 ### Online solutions
 
@@ -103,7 +110,7 @@ julius:
 
 #### Kaldi server
 
-###### Learn how to setup a kaldi server [here](http://kaldi-asr.org/doc/ )
+###### Learn how to setup a kaldi server [here](http://kaldi-asr.org/doc/)
 
 ###### Setup profile.yml
 
