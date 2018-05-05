@@ -43,13 +43,14 @@ Otherwise use ```sudo su```
 
 Then this:
 
-```add-apt-repository -y ppa:webupd8team/java && apt update && apt install -y oracle-java8-installer unzip build-essential git && exit '''
+```add-apt-repository -y ppa:webupd8team/java && apt update && apt install -y oracle-java8-installer unzip build-essential git && exit ```
 
-''wget http://mary.dfki.de/download/5.1.2/marytts-installer-5.1.2.zip && unzip marytts-installer-5.1.2.zip && cd marytts-installer-5.1.2 && ./marytts install ```
+```wget http://mary.dfki.de/download/5.1.2/marytts-installer-5.1.2.zip && unzip marytts-installer-5.1.2.zip && cd marytts-installer-5.1.2 && ./marytts install ```
 
 
 Now you need to update your ~/.jasper/profile.yml:
 **Hint: the bold words from [this wiki page](https://github.com/chrobione/Jasper2fork/wiki/Public-MaryTTS-Server) are the voice selections**
+
 ```
 # Text To Speech Config default is espeak-tts
 # uncomment to use
@@ -63,7 +64,7 @@ mary-tts:
 
 ```
 
-chrobi.me public server config
+**chrobi.me public server config:**
 
 ```
 # Text To Speech Config default is espeak-tts
