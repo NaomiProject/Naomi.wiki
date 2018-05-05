@@ -1,0 +1,1 @@
+# How to install a new plugin on Jasper2fork
