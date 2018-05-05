@@ -1,3 +1,5 @@
+# previous name: .asoundrc WTH?
+
 I have no clue either, but I am putting this up here to give my spin on what I think the deal is.  
 
 My information comes from a fellow named Lee in the Slack channel which pointed me to this [Jasper Support Google Group](https://groups.google.com/forum/#!searchin/jasper-support-forum/unable$20to$20open$20slave/jasper-support-forum/zhPkx7ToIxo/sexgiqK3BAAJ).  
