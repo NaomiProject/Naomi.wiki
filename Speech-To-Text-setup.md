@@ -12,17 +12,18 @@ STT, for Speech To Text, is a computer program that can analyze voice recording 
 
 With **Jasper**, you have access to differents Speech To Text engines:
 
-- **Online solutions**: 
-  - [Wit.ai](https://wit.ai/)
-  - [Google Cloud STT](https://cloud.google.com/speech-to-text/)
-  - [AT&T Speech API](https://developer.att.com/blog/at-amp-t-text-to-speech-and-speech-to-text-api-tutorial)
+| Engine name          | Privacy Respect | Type | Self Hosting | Requests (free account) | Quality | Platform |
+| --------------------- | -------| ------| -------|--------------| --------- | ---------- | 
+| *[Wit.ai](https://wit.ai/)* | 👎 | **On**line | NO | Unlimited | Really good | Any |
+| *[Google Cloud STT](https://cloud.google.com/speech-to-text/)* | 👎 | **On**line | NO | **?** | Really good | Any |
+| *[AT&T Speech API](https://developer.att.com/blog/at-amp-t-text-to-speech-and-speech-to-text-api-tutorial)* | 👎 | **On**line | NO | **?** | **?** | Any |
+| *[Pocketsphinx](https://github.com/cmusphinx/pocketsphinx)* | 👍 | **Off**line | **YES** | Unlimited | **?** | Linux 🐧 |
+| *[Julius](http://julius.osdn.jp/en_index.php)* | 👍  | **Off**line | **YES** | Unlimited | **?** | Linux 🐧 |
+| *[Kaldi](http://kaldi-asr.org/)* | 👍  | **On**line | **YES** | Unlimited | **?** | Linux 🐧 |
 
-- **Offline solutions**:
-  - [Pocketsphinx](https://github.com/cmusphinx/pocketsphinx)
-  - [Julius](http://julius.osdn.jp/en_index.php)
-  - [Kaldi](http://kaldi-asr.org/) 
+#### **"?" Meaning never tested or unknown data**
 
-For accuracy and really good undestanding, online solutions are better
+For accuracy, really good undestanding and easy to use, online solutions are better
 
 For privacy reasons and to use Jasper without internet access, we recommend to use offline solutions
 
