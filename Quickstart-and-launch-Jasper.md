@@ -7,7 +7,7 @@ launching this command:
 
 `python ~/j2f/jasper/populate.py `
 
-This program will guide your by creating a profile to use Jasper.
+This program will guide you by creating a profile to use Jasper.
 
 then setup manually this file, adding others really importants things like:
 
@@ -17,15 +17,19 @@ then setup manually this file, adding others really importants things like:
 * [Audio engine](https://github.com/jasper2fork/j2f/wiki/Audio-setup)
 ...
 
+**Need help ? Come talk on [our Discord server](https://discord.gg/kSnVC9C)**
+
 ## How to launch Jasper from CLI 
 
-Basically if you want to launch Jasper, open terminal on linux or your Raspberry Pi device using SSH connexion and type the following commands: 
+Basically if you want to launch Jasper, open terminal on Linux or your Raspberry Pi device using SSH connexion and type the following commands: 
 
 ``cd ~/j2f/``
 
+and then type: 
+
 ``python Jasper.py`` 
 
-### Advanced stuff
+### Advanced stuff for Developers/Makers
 
 You can launch Jasper with differents arguments using the command line:
 
