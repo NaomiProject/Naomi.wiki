@@ -2,6 +2,8 @@
 
 ## ⚠️ Help here will may not work on the original Jasper project 
 
+## Stuff in progress, things will may change. 
+
 This fork is to continue the fine work of the Jasper original developers from their jasper-dev branch.
 
 Our hope is to one day merge everything back with the original project.  
