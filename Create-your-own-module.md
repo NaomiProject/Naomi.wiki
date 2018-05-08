@@ -1,21 +1,25 @@
 # Create your own modules
 
+## Work in progress, planning to change the whole tutorial in the comming days.
+
 ## 1. Requirement
 
-First, create a folder in /plugins/speechhandler with the name of your module
+First, create a folder in `/plugins/speechhandler` with the name of your module
+
+`~/j2f/plugins/speechhandler/your_plugin_name`
+
 Basicaly, you have to create 3 files: 
 
-* _**your_module.py**_ which contain the main code
-* _**_main_.py**_ for _initialize_ the module, 
-* _**plugin.info**_ that _contain information about the module_
+* `your_module.py` which contain the main code
+* `_init_.py` for _initialize_ the module, 
+* `plugin.info` that _contain informations about the module_
 
-Don't forget to create a folder named 'locale' that contain all _**the translations files (.po)**_
+and a folder named `locale` that contain all _**the translations files (.po)**_
 
-it should look like [this](https://ibb.co/knXZ3F)
+the three should look like this: 
 
+![](https://image.ibb.co/ggdkAv/module_architecture.png)
 
-
-Here are some templates to create a Jasper2fork module
 
 ## 2. First steps
 
@@ -63,6 +67,9 @@ class "NAMEOFYOURPLUGIN"(plugin.SpeechHandlerPlugin):
         return any(p.lower() in text.lower() for p in self.get_phrases())
 
 ```
+Explanation:
+
+`self.gettext` method is to internationalize (to translate the project) and is connected to the .po files in the `locale` subfolder.
 
 
 ### B- _ main _.py
