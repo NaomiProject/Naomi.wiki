@@ -26,8 +26,9 @@ This fork is to continue the fine work of the Jasper original developers from th
 1. [Install plugins](https://github.com/jasper2fork/j2f/wiki/Install-a-new-plugin) - *In progress*
 2. [Create your own plugin](https://github.com/jasper2fork/j2f/wiki/Create-your-own-module) - *Improvements are coming* 
 
+To help you to setup `profile.yml`, [here's an example of how it should looks like](https://github.com/jasper2fork/j2f/wiki/Example-of-profile.yml) 
 
-**Need help ? come talk on [our Discord server](https://discord.gg/kSnVC9C)**
+**Need more help ? come talk on [our Discord server](https://discord.gg/kSnVC9C)**
 
 # Comms INFO:
 
