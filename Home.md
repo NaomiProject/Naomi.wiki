@@ -21,7 +21,7 @@ This fork is to continue the fine work of the Jasper original developers from th
 9. [Quickstart and launch Jasper](https://github.com/jasper2fork/j2f/wiki/Quickstart-and-launch-Jasper)
 10. [Preinstalled plugins and how to use them](https://github.com/jasper2fork/j2f/wiki/Preinstalled-and-available-plugins)
 
-**Going further:** 
+**Go further:** 
 
 1. [Install plugins](https://github.com/jasper2fork/j2f/wiki/Install-a-new-plugin) - *In progress*
 2. [Create your own plugin](https://github.com/jasper2fork/j2f/wiki/Create-your-own-module) - *Improvements are coming* 
