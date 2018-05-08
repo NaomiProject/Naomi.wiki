@@ -1,15 +1,33 @@
 # Welcome to the Jasper2fork wiki!
 
-## ⚠️ Help here will may not work on the original Jasper project 
+⚠️**Help here don't work on the original Jasper project**
 
-## Stuff in progress, things will may change. 
+**Stuff in progress, things will may change.**
 
 This fork is to continue the fine work of the Jasper original developers from their jasper-dev branch.
 
-Our hope is to one day merge everything back with the original project.  
+# Table of contents
 
-Until then this is where we will play.
+**We recommend you to install and setup Jasper in the following order:**
 
+1. [How to install Jasper](https://github.com/jasper2fork/j2f/wiki/Installation-steps-for-Jasper2Fork)
+2. [Personal profile setup](https://github.com/jasper2fork/j2f/wiki/Personal-profile-setup)
+3. [Raspberry Pi only: Audio configuration](https://github.com/jasper2fork/j2f/wiki/Raspberry-Pi-Audio-Configuration)
+4. [Speech To Text Setup](https://github.com/jasper2fork/j2f/wiki/Speech-To-Text-setup)
+5. [Text To Speech Setup](https://github.com/jasper2fork/j2f/wiki/Text-To-Speech-setup)
+6. [Audio setup](https://github.com/jasper2fork/j2f/wiki/Audio-setup)
+7. [Snowboy trigger setup](https://github.com/jasper2fork/j2f/wiki/Snowboy-hotword-trigger-setup)
+8. [Make it work in another language (if needed)](https://github.com/jasper2fork/j2f/wiki/Making-it-work-with-another-Language)
+9. [Quickstart and launch Jasper](https://github.com/jasper2fork/j2f/wiki/Quickstart-and-launch-Jasper)
+10. [Preinstalled plugins and how to use them](https://github.com/jasper2fork/j2f/wiki/Preinstalled-and-available-plugins)
+
+**Going further:** 
+
+1. [Install plugins](https://github.com/jasper2fork/j2f/wiki/Install-a-new-plugin) - *In progress*
+2. [Create your own plugin]() - *Improvements are coming* 
+
+
+**Need help ? come talk on [our Discord server](https://discord.gg/kSnVC9C)**
 
 # Comms INFO:
 
@@ -19,17 +37,4 @@ We will be using discord.app for our day to day comms on this project.
 
 Please look around and see what you can do to help, if nothing else create an issue of what you think needs help.  This too is helping.
 
-Moving into the the how to of this:
 
-So the easiest way to get this up and going is by downloading the image posted by MattCurry.
-
-Before I was banned I made mirrors for the community to download from with out having another program.
-These mirrors are still active.
-The torrent currently has two dedicated seeders on the same servers hosting the direct https downloads at Digital Ocean.
-
-
-### [USA](https://files.chrobi.me) 
-
-### [UK](https://londonfiles.chrobi.me/)
-
-   **To be continued....**
