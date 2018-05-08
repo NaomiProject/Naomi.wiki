@@ -1,14 +1,31 @@
 ## Jasper come with preinstalled plugins:
 
 * Birthday (using Facebook API)
+  * **Try it:** "Jasper, do i have Facebook notifications?"
+
 * Clock
+  * **Try it:** "Jasper, What’s the time?
+
 * Gmail (using Gmail API)
+  * **Try it:** "Jasper, Do I have any email?"
+
 * Life (H2G2 Joke)
-* Mdpcontrol (Music Player daemon)
+  * **Try it:** "What is the meaning of life?"
+
+* Mdpcontrol (Music Player daemon) with Spotify
+  * **Try it:** "Jasper, Play bohemian Rhapsody" 
+
 * News
+  * **Try it:** "Jasper, What’s in the news?"
+  
 * Notification
+  * **Try it:** "Jasper, any Facebook notifications?
+  
 * Unclear
+  
 * Weather (Yahoo Weather API) - *Deprecated*, alternative in progress
+  * **Try it:** "Jasper, How’s the weather?… What’s the weather like tomorrow?"
+  
 
 **Need help ? come talk on [our Discord server](https://discord.gg/kSnVC9C)**
 
@@ -18,7 +35,7 @@ The Birthday make you remember your friends and familly birthdays, using the Fac
 
 **triggers word are:** *Birthday*
 
-**Example:** "Jasper, what are today's birthay ?"
+**Example:** "Jasper, Who has a birthday today?"
 
 **Available languages:**
 * English
@@ -82,7 +99,7 @@ Responds to user-input, typically speech text, by relaying the true meaning of l
 
 ## MdpControl (Music Player daemon)
 
-Control your MPD server and listen to music
+Control your MPD server and listen to music using Spotify
 
 **triggers word are:** *MUSIC*, *SPOTIFY*
 
