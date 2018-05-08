@@ -24,7 +24,7 @@ Once it's done, check if your model work and download the generated `.pmdl` file
 
 ### Use this model 
 
-rename your .pmdl file into `Jasper.pmdl` and place it into the folder `~/j2f/`
+rename your .pmdl file to `Jasper.pmdl` and place it into the folder `~/j2f/`
 
 ### Set it up in `profile.yml` 
 
