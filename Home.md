@@ -1,6 +1,6 @@
 # Welcome to the Jasper2fork wiki!
 
-⚠️**Help here don't work on the original Jasper project**
+⚠️**this wiki don't work on the original Jasper project**
 
 **Stuff in progress, things will may change.**
 
