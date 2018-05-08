@@ -2,7 +2,7 @@
 
 ## Start with Jasper
 
-Once you've downloaded Jasper and his dependencies, you'll soon able to use it, but first, add your crendencial by
+Once you've downloaded/installed Jasper and its dependencies, you'll soon able to use it, but first, add your crendencial by
 launching this command:
 
 `python ~/j2f/jasper/populate.py `
