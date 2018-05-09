@@ -2,7 +2,7 @@
 
 ## Work in progress, planning to change the whole tutorial in the comming days.
 
-## 1. Requirement
+## Requirements
 
 First, create a folder in `/plugins/speechhandler` with the name of your module
 
@@ -16,7 +16,7 @@ Basicaly, you have to create 3 files:
 
 and a folder named `locale` that contain all _**the translations files (.po)**_
 
-the three should look like this: 
+the tree should look like this: 
 
 ![](https://image.ibb.co/ggdkAv/module_architecture.png)
 
@@ -177,7 +177,7 @@ As Notification modules run in the background, they require their own threads. T
 All the code for notifications can be found in Notifications module
 
 
-## `_main_.py` file 
+### `_main_.py` file 
 
 `_main_.py` is the initialization file, follow this syntax:
 
