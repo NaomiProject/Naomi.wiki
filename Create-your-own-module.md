@@ -22,11 +22,13 @@ the three should look like this:
 
 We will explain why we need them later.
 
+**Need help ? Come talk with us on [our Discord server](https://discord.gg/kSnVC9C)**
+
 ## Developer API 
 
 ### Standard module 
 
-`Active` interaction with Jasper, trigger Jasper with hotword and ask it to execute a module.
+*Active* interaction with Jasper, trigger Jasper with hotword and ask it to execute a module.
 
 #### Getting started 
 
@@ -40,13 +42,24 @@ We will answer to theses questions:
 * What does valid input to this module look like?
 * What do we do with valid input?
 
+but first to use the Jasper API, import the following library in your python program:
+
+```python
+from jasper import plugin
+```
+and define the main class:
+
+```python
+class <Plugin_name>(plugin.SpeechHandlerPlugin):
+```
+
 #### What keywords do we need to recognize in the user’s speech?
 
 We're thiking about words Jasper need to detect in the user's speech, what words does the speech-to-text system need to be able to identify when the user speaks into the microphone
 
 As previously mentioned, we keep the speech-to-text dictionary small to improve accuracy, so **we ask that every module makes public the exact words it will need to detect from speech input.**
 
-In code, we will need a function named `get_phrases` that return a list of keyword with the `self.gettext` function that allow us to translate our modules.
+In code, we will need a method in your class named `get_phrases` that return a list of keyword with the `self.gettext` function that allow us to translate our modules.
 Here's an example:
 
 ```python
@@ -60,7 +73,7 @@ If your module doesnt require any, don't use this function.
 
 we’re thinking about the translated text that the module will interpret: that is, once the speech-to-text system has done its work, what valid text inputs will this module accept?
 
-In terms of code, the interface requests a method `isValid(input)` that returns True if the input is valid for this module, and False otherwise.
+In terms of code, the interface requests a method, in your class, named `isValid(input)` that returns True if the input is valid for this module, and False otherwise.
 
 For Life.py, we just want the user input to contain some variation of “meaning of life”, such as “What’s the meaning of life?” or “Tell me the meaning of life”, which we accomplish as follows:
 
@@ -151,64 +164,39 @@ Of course, as the profile is just a dictionary, it can be extended in whatever w
 
 Jasper will automatically detect your module on restart and begin to respond to the user inputs you defined as valid in isValid(text). 
 
-### A- Components of your_module.py, based on the life plugins
+**See an example [Here](https://github.com/jasper2fork/j2f/blob/master/plugins/speechhandler/life/life.py)**
 
+### Notification module (*maybe deprecated*)
+
+The interaction here is *passive*: Jasper will do some silent monitoring of some information stream (e.g., checking Twitter or email) and speak when there is something important to report.
+
+#### The Basic Architecture
+
+As Notification modules run in the background, they require their own threads. The main idea is that these Notifier’s have some operation in which they scrape or check for notifications, which are then stored in a thread-safe Queue and, soonafter, reported by Jasper.
+
+All the code for notifications can be found in Notifications module
+
+
+## `_main_.py` file 
+
+`_main_.py` is the initialization file, follow this syntax:
+
+```python
+from your_module.py import <Plugin_name>
 ```
-# -*- coding: utf-8 -*-
-import random
-from jasper import plugin " ==> you have to import these library to use Jasper"
+<Plugin_name> is the class from `<your_module_name>.py` file:
 
-
-class "NAMEOFYOURPLUGIN"(plugin.SpeechHandlerPlugin):
-    def get_phrases(self):
-        return [self.gettext("WORD1"), 
-                self.gettext("WORD2"), 
-                self.gettext("WORD..."), 
-                ... ]                    "==> words used to call your module"                    
-
-    def handle(self, text, mic):
-        
-        """ main part of the module """ 
-        
-        """
-        Responds to user-input, typically speech text, by relaying the
-        meaning of life.
-        Arguments:
-        text -- user-input, typically transcribed speech
-        mic -- used to interact with the user (for both input and output)
-        """
-        messages = [
-            self.gettext("It's 42, you idiot."),
-            self.gettext("It's 42. How many times do I have to tell you?")
-        ]
-
-        message = random.choice(messages)
-
-        mic.say(message)
-
-    def is_valid(self, text):
-        """
-        Returns True if the input is related to the meaning of life. .  ==> This return a boolean value if 
-                                                                            one of the word in the sentence is a word      in get_phrases method
-        Arguments:
-        text -- user-input, typically transcribed speech
-        """
-        return any(p.lower() in text.lower() for p in self.get_phrases())
-
+```python
+class <Plugin_name>(plugin.SpeechHandlerPlugin):
 ```
-Explanation:
 
-`self.gettext` method is to internationalize (to translate the project) and is connected to the .po files in the `locale` subfolder.
+### plugin.info file
 
+Plugin.info are every informations about the plugins like the author, the version ...
 
-### B- _ main _.py
+For every loaded plugins, plugins.info are displayed in CLI when you launch Jasper with the `--list-plugins`` argument.
 
-```
-from your_module.py import "NAMEOFYOURPLUGIN"
-```
-"NAMEOFYOURPLUGIN" is the class from your_module.py
-
-### C- plugin.info template
+Here's the template:
 
 ```
 [Plugin]
@@ -223,10 +211,17 @@ Name = name or nickname of the author
 URL = link of the autor website, or github page
 ```
 
-### D- translation file (.po) in the locale folder, template based on the life plugin translation file
+### translation files (.po) 
+
+The program must be in English first and then translate it using theses files (to avoid by example that someone hear French sentences while he's Deutch).
+
+Every translation files (.po) are in the locale folder,
+
+when you use `self.gettext` method, the string that follow this method is linked to the translation file, you can then translate your program in an other language (make sure your your translations are in the same order of appearance as the python program)
+
+template based on the life plugin translation file:
 
 ```
-
 # Jasper Meaning of Life Plugin 
 # Copyright (C) 2015 Shubhro Saha, Charlie Marsh & Jan Holthuis
 # This file is distributed under the same license as the Jasper package.
