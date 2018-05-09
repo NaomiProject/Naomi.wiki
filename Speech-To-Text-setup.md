@@ -96,6 +96,8 @@ pocketsphinx:
 
 #### Julius
 
+**Note that you will need to train your own acoustic model, which is a very complex task that we do not provide support for.**
+
 ###### Install Julius
 
 [Here are the steps](https://julius.osdn.jp/juliusbook/en/desc_install.html)
