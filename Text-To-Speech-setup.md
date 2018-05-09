@@ -77,8 +77,9 @@ tts_engine: espeak-tts
 
 #Optional parameters
 espeak-tts:
-  pitch_adjustment: 40
-  words_per_minute: 160
+  voice: 'default+m3'   #Optional
+  pitch_adjustment: 40  #Optional
+  words_per_minute: 160 #Optional
 
 ```
 #### SvoxPico
