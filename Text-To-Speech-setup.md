@@ -1,6 +1,5 @@
 # How To Configure the Text To Speech engine in the profile.yml file manually
 
-### Work in progress
 ### We do not provide any guarantee
 
 ## Introduction
