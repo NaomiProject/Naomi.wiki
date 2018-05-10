@@ -12,7 +12,7 @@ This fork is to continue the fine work of the Jasper original developers from th
 
 1. [How to install Jasper](https://github.com/jasper2fork/j2f/wiki/Installation-steps-for-Jasper2Fork)
 2. [Personal profile setup](https://github.com/jasper2fork/j2f/wiki/Personal-profile-setup)
-3. [Raspberry Pi only: Audio configuration](https://github.com/jasper2fork/j2f/wiki/Raspberry-Pi-Audio-Configuration)
+3. [Raspberry Pi only: Audio configuration](https://github.com/jasper2fork/j2f/wiki/Raspberry-Pi-only:-Audio-Configuration)
 4. [Speech To Text Setup](https://github.com/jasper2fork/j2f/wiki/Speech-To-Text-setup)
 5. [Text To Speech Setup](https://github.com/jasper2fork/j2f/wiki/Text-To-Speech-setup)
 6. [Audio setup](https://github.com/jasper2fork/j2f/wiki/Audio-setup)
