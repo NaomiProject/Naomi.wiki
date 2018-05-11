@@ -1,33 +1,33 @@
-## Jasper come with preinstalled plugins:
+## OVIA come with preinstalled plugins:
 
 * Birthday (using Facebook API)
-  * **Try it:** "Jasper, do i have Facebook notifications?"
+  * **Try it:** "OVIA, do i have Facebook notifications?"
 
 * Clock
-  * **Try it:** "Jasper, What’s the time?
+  * **Try it:** "OVIA, What’s the time?
 
 * Gmail (using Gmail API)
-  * **Try it:** "Jasper, Do I have any email?"
+  * **Try it:** "OVIA, Do I have any email?"
 
 * Life (H2G2 Joke)
-  * **Try it:** "What is the meaning of life?"
+  * **Try it:** "OVIA, What is the meaning of life?"
 
 * Mdpcontrol (Music Player daemon) with Spotify
-  * **Try it:** "Jasper, Play bohemian Rhapsody" 
+  * **Try it:** "OVIA, Play bohemian Rhapsody" 
 
 * News
-  * **Try it:** "Jasper, What’s in the news?"
+  * **Try it:** "OVIA, What’s in the news?"
   
 * Notification
-  * **Try it:** "Jasper, any Facebook notifications?
+  * **Try it:** "OVIA, any Facebook notifications?
   
 * Unclear
   
 * Weather (Yahoo Weather API) - *Deprecated*, alternative in progress
-  * **Try it:** "Jasper, How’s the weather?… What’s the weather like tomorrow?"
+  * **Try it:** "OVIA, How’s the weather?… What’s the weather like tomorrow?"
   
 
-**Need help ? come talk on [our Discord server](https://discord.gg/kSnVC9C)**
+**Need help ? come talk on [our Discord server](https://discord.gg/cVMrAbj)**
 
 ## Birthay
 
@@ -35,7 +35,7 @@ The Birthday make you remember your friends and familly birthdays, using the Fac
 
 **triggers word are:** *Birthday*
 
-**Example:** "Jasper, Who has a birthday today?"
+**Example:** "OVIA, Who has a birthday today?"
 
 **Available languages:**
 * English
@@ -57,7 +57,7 @@ Clock plugin give you the time.
 
 **triggers word are:** *Time*
 
-**Example:** "Jasper, what time is it ?"
+**Example:** "OVIA, what time is it ?"
 
 **Available languages:**
 * English
@@ -70,7 +70,7 @@ Fetches a list of unread email objects from a user's Gmail inbox.
 
 **triggers word are:** *Email*, *Inbox*
 
-**Example:** "Jasper, what are the inbox emails ?"
+**Example:** "OVIA, what are the inbox emails ?"
 
 **Available languages:**
 * English
@@ -90,7 +90,7 @@ Responds to user-input, typically speech text, by relaying the true meaning of l
 
 **triggers word are:** *MEANING OF LIFE*
 
-**Example:** "Jasper, what's the meaning of life ?"
+**Example:** "OVIA, what's the meaning of life ?"
 
 **Available languages:**
 * English
@@ -103,7 +103,7 @@ Control your MPD server and listen to music using Spotify
 
 **triggers word are:** *MUSIC*, *SPOTIFY*
 
-**Example:** "Jasper, play Bohemian Rhapsody by Queen"
+**Example:** "OVIA, play Bohemian Rhapsody by Queen"
 
 **Available languages:**
 * English
@@ -126,7 +126,7 @@ Stay informed what's going on
 
 **Triggers word are:** *NEW*, *HEADLINE*
 
-**Example:** "Jasper, what are the news ?"
+**Example:** "OVIA, what are the news ?"
 
 **Available languages:**
 * English
@@ -135,7 +135,7 @@ Stay informed what's going on
 
 ## Notifications
 
-Get notifications from Facebook, Jasper tell you when you have a notification, no triggers needed.
+Get notifications from Facebook, OVIA tell you when you have a notification, no triggers needed.
 
 **Available languages:**
 * English
@@ -163,7 +163,7 @@ Get weather forecasts from wunderground.cèom
 
 **Triggers word are:** *Weather*, *Today*, *Tomorrow*, *Temperature*, *Forecast*
 
-**Example:** "Jasper, what's the weather today ?"
+**Example:** "OVIA, what's the weather today ?"
 
 **Available languages:**
 * English
