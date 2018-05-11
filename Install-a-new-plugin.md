@@ -1,4 +1,4 @@
-# How to install a new plugin on Jasper2fork
+# How to install a new plugin on OVIA
 
 To install a new plugin, download it and put it into `~/OVIA/plugins/speechhandler/`
 
