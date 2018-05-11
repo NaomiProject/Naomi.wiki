@@ -6,7 +6,7 @@
 
 First, create a folder in `/plugins/speechhandler` with the name of your module
 
-`~/j2f/plugins/speechhandler/your_plugin_name`
+`~/OVIA/plugins/speechhandler/your_plugin_name`
 
 Basicaly, you have to create 3 files: 
 
@@ -22,19 +22,19 @@ the tree should look like this:
 
 We will explain why we need them later.
 
-**Need help ? Come talk with us on [our Discord server](https://discord.gg/kSnVC9C)**
+**Need help ? Come talk with us on [our Discord server](https://discord.gg/cVMrAbj)**
 
 ## Developer API 
 
 ### Standard module 
 
-*Active* interaction with Jasper, trigger Jasper with hotword and ask it to execute a module.
+*Active* interaction with OVIA, trigger OVIA with hotword and ask it to execute a module.
 
 #### Getting started 
 
 We will use the life plugin as our example.
 
-The basic functionality: *You ask Jasper about the meaning of life, and he responds with some variation on “It’s 42.”*
+The basic functionality: *You ask OVIA about the meaning of life, and he responds with some variation on “It’s 42.”*
 
 We will answer to theses questions:
 
@@ -42,7 +42,7 @@ We will answer to theses questions:
 * What does valid input to this module look like?
 * What do we do with valid input?
 
-but first to use the Jasper API, import the following library in your python program:
+but first to use the OVIA API, import the following library in your python program:
 
 ```python
 from jasper import plugin
@@ -55,7 +55,7 @@ class <Plugin_name>(plugin.SpeechHandlerPlugin):
 
 #### What keywords do we need to recognize in the user’s speech?
 
-We're thiking about words Jasper need to detect in the user's speech, what words does the speech-to-text system need to be able to identify when the user speaks into the microphone
+We're thiking about words OVIA need to detect in the user's speech, what words does the speech-to-text system need to be able to identify when the user speaks into the microphone
 
 As previously mentioned, we keep the speech-to-text dictionary small to improve accuracy, so **we ask that every module makes public the exact words it will need to detect from speech input.**
 
@@ -108,7 +108,7 @@ def handle(text, mic, profile):
 
 The `handle` method will typically make active use of the user input (i.e., `text`), as in the following example.
 
-This is a valid concern. Say you have both the ‘News’ and ‘Hacker News’ modules installed on your Jasper device, and the user input is “What’s on Hacker News?”. The ‘News’ module accepts any input with the (case-insensitive) string “news” in it; the ‘Hacker News’ module accepts any input with the (case-insensitive) string “hacker news” in it. So both would accept this input; but running more than one module is somewhat nonsensical. Which gets priority?
+This is a valid concern. Say you have both the ‘News’ and ‘Hacker News’ modules installed on your OVIA device, and the user input is “What’s on Hacker News?”. The ‘News’ module accepts any input with the (case-insensitive) string “news” in it; the ‘Hacker News’ module accepts any input with the (case-insensitive) string “hacker news” in it. So both would accept this input; but running more than one module is somewhat nonsensical. Which gets priority?
 
 The more reasonable choice would be to pass it to the ‘Hacker News’ module. Why? It has more specific requirements on accepting user input and will trigger fewer false positives. The key idea, then, is to give a higher ‘priority’ to modules that accept more specific user input.
 
@@ -162,13 +162,13 @@ Of course, as the profile is just a dictionary, it can be extended in whatever w
 
 #### Finishing Steps
 
-Jasper will automatically detect your module on restart and begin to respond to the user inputs you defined as valid in isValid(text). 
+OVIA will automatically detect your module on restart and begin to respond to the user inputs you defined as valid in isValid(text). 
 
-**See an example [Here](https://github.com/jasper2fork/j2f/blob/master/plugins/speechhandler/life/life.py)**
+**See an example [Here](https://github.com/TheOVIAproject/OVIA/blob/master/plugins/speechhandler/life/life.py)**
 
 ### Notification module (*maybe deprecated*)
 
-The interaction here is *passive*: Jasper will do some silent monitoring of some information stream (e.g., checking Twitter or email) and speak when there is something important to report.
+The interaction here is *passive*: OVIA will do some silent monitoring of some information stream (e.g., checking Twitter or email) and speak when there is something important to report.
 
 #### The Basic Architecture
 
@@ -194,7 +194,7 @@ class <Plugin_name>(plugin.SpeechHandlerPlugin):
 
 Plugin.info are every informations about the plugins like the author, the version ...
 
-For every loaded plugins, plugins.info are displayed in CLI when you launch Jasper with the `--list-plugins`` argument.
+For every loaded plugins, plugins.info are displayed in CLI when you launch OVIA with the `--list-plugins`` argument.
 
 Here's the template:
 
