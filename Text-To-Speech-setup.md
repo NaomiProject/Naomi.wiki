@@ -6,9 +6,9 @@
 
 *What's a TTS ?*
 
-TTS, stand for Text To Speech, is a software that transform text into speeches, it's the Jasper voice somehow
+TTS, stand for Text To Speech, is a software that transform text into speeches, it's the OVIA voice somehow
 
-Jasper provide support for numerous engines: 
+OVIA provide support for numerous engines: 
 
 | Engine name          | Privacy Respect | Type | Self Hosting | Requests (free account) | Quality | Platform |
 | --------------------- | -------| ------| -------|--------------| --------- | ---------- | 
@@ -30,7 +30,7 @@ To edit it with nano (installed by default on Raspbian for Raspberry Pi), using 
 
 `sudo nano ~/.jasper/profile.yml`
 
-**Need help ? Come talk on [our discord server](https://discord.gg/kSnVC9C)**
+**Need help ? Come talk on [our discord server](https://discord.gg/cVMrAbj)**
 
 #### Google TTS
 
@@ -114,7 +114,7 @@ flite-tts:
 ###### Install your MaryTTS server
 
 MaryTTS is too heavy and memory-hungry to be installed on a Raspberry Pi, to use it you'll have to setup a server
-[Here are the steps](https://github.com/jasper2fork/j2f/wiki/Making-your-own-marytts-server), or use a server provided by the community or else.
+[Here are the steps](https://github.com/TheOVIAproject/OVIA/wiki/Making-your-own-marytts-server), or use a server provided by the community or else.
 
 ###### Set it up in `profile.yml`
 
