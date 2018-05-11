@@ -8,9 +8,9 @@
 
 *What's a STT ?*
 
-STT, for Speech To Text, is a computer program that can analyze voice recording and find out word and sentences said, it's somehow the ears of Jasper.
+STT, for Speech To Text, is a computer program that can analyze voice recording and find out word and sentences said, it's somehow the ears of OVIA.
 
-With **Jasper**, you have access to differents Speech To Text engines:
+With **OVIA**, you have access to differents Speech To Text engines:
 
 | Engine name          | Privacy Respect | Type | Self Hosting | Requests (free account) | Quality | Platform |
 | --------------------- | -------| ------| -------|--------------| --------- | ---------- | 
@@ -25,7 +25,7 @@ With **Jasper**, you have access to differents Speech To Text engines:
 
 For accuracy, really good undestanding and easy to use, online solutions are better
 
-For privacy reasons and to use Jasper without internet access, we recommend to use offline solutions
+For privacy reasons and to use OVIA without internet access, we recommend to use offline solutions
 
 ## Setup TTS in `~/.jasper/profile.yml`
 
@@ -35,7 +35,7 @@ To edit it with nano (installed by default on Raspbian for Raspberry Pi), using 
 
 `sudo nano ~/.jasper/profile.yml`
 
-**Need help ? Come talk on [our discord server](https://discord.gg/kSnVC9C)**
+**Need help ? Come talk on [our discord server](https://discord.gg/cVMrAbj)**
 
 ### Online solutions
 
