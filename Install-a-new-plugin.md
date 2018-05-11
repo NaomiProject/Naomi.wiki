@@ -1,8 +1,8 @@
 # How to install a new plugin on Jasper2fork
 
-To install a new plugin, download it and put it into `~/j2f/plugins/speechhandler/`
+To install a new plugin, download it and put it into `~/OVIA/plugins/speechhandler/`
 
-and then compile the translations: `./j2f/compile_translations.sh` 
+and then compile the translations: `./OVIA/compile_translations.sh` 
 
 Don't forget to check if the plugins requires settings in `profile.yml` (this should be indicated in the plugin documentation/wiki) and if the plugin is available in your language.
 
