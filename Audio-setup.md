@@ -1,10 +1,10 @@
-# Jasper audio setup in `profile.yml`
+# OVIA audio setup in `profile.yml`
 
 Help needed for this wiki, incomplete at this moment because of missing informations.
 
-**Need help ? come talk on [our Discord server](https://discord.gg/xvsSzT6)**
+**Need help ? come talk on [our Discord server](https://discord.gg/cVMrAbj)**
 
-You have to choose one of the 2 audio engines availlable on Jasper:
+You have to choose one of the 2 audio engines availlable on OVIA:
 
 * PyAudio
 * Alsa
