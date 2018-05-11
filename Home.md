@@ -10,7 +10,7 @@ This fork is to continue the fine work of the Jasper original developers from th
 
 **We recommend you to install and setup OVIA in the following order:**
 
-1. [How to install OVIA](https://github.com/TheOVIAproject/OVIA/wiki/Installation-steps-for-Jasper2Fork)
+1. [How to install OVIA](https://github.com/TheOVIAproject/OVIA/wiki/Installation-steps-for-OVIA)
 2. [Personal profile setup](https://github.com/TheOVIAproject/OVIA/wiki/Personal-profile-setup)
 3. [Raspberry Pi only: Audio configuration](https://github.com/TheOVIAproject/OVIA/wiki/Raspberry-Pi-only:-Audio-Configuration)
 4. [Speech To Text Setup](https://github.com/TheOVIAproject/OVIA/wiki/Speech-To-Text-setup)
@@ -18,7 +18,7 @@ This fork is to continue the fine work of the Jasper original developers from th
 6. [Audio setup](https://github.com/TheOVIAproject/OVIA/wiki/Audio-setup)
 7. [Snowboy trigger setup](https://github.com/TheOVIAproject/OVIA/wiki/Snowboy-hotword-trigger-setup)
 8. [Make it work in another language (if needed)](https://github.com/TheOVIAproject/OVIA/wiki/Making-it-work-with-another-Language)
-9. [Quickstart and launch OVIA](https://github.com/TheOVIAproject/OVIA/wiki/Quickstart-and-launch-Jasper)
+9. [Quickstart and launch OVIA](https://github.com/TheOVIAproject/OVIA/wiki/Quickstart-and-launch-OVIA)
 10. [Preinstalled plugins and how to use them](https://github.com/TheOVIAproject/OVIA/wiki/Preinstalled-and-available-plugins)
 
 **Go further:** 
