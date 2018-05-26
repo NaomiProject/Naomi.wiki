@@ -252,10 +252,10 @@ msgid "It's 42. How many times do I have to tell you?"
 msgstr ""
 
 ```
-if you want to use an other language, i'll have to translate between the quotations marks  ```msgstr ""```  and create a new file, every module translation file have to be based on an English translation file
-like fr_FR.po, don't forget to change the language line, every revisions and creations (POT-Creation-Date ...) dates and add your name/nickname. 
+if you want to use an other language, you'll have to translate between the quotations marks  ```msgstr ""```  and create a new file, every module translation files have to be based on an English translation file
+like `fr-FR.po`, don't forget to change the language line, every revisions and creations (POT-Creation-Date ...) dates and add your name/nickname. 
 
-an exeample with the french file (fr_FR.po) on the same plugin:
+an example with the French translation file (fr-FR.po) on the same plugin:
 
 ```
 
