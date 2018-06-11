@@ -1,6 +1,6 @@
 # Welcome to the OVIA wiki!
 
-⚠️**this wiki don't work on the original Jasper project**
+⚠️**this wiki don't work on the [original Jasper project](http://jasperproject.github.io/), it only work for OVIA**
 
 **Stuff in progress, things will may change.**
 
