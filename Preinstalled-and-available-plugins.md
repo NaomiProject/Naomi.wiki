@@ -157,9 +157,11 @@ Dummy module to handle unknown speech, no triggers.
 * French
 * Deutch 
 
-## Weather - *Deprecated* 
+## OpenWeather
 
-Get weather forecasts from wunderground.cèom
+Get weather forecasts from OpenWeatherMap
+
+To get your API key, you have to create a free account on the [OpenWeatherMap](https://openweathermap.org/) website
 
 **Triggers word are:** *Weather*, *Today*, *Tomorrow*, *Temperature*, *Forecast*
 
@@ -168,12 +170,13 @@ Get weather forecasts from wunderground.cèom
 **Available languages:**
 * English
 * French
-* Deutch 
 
 #### setup Weather in `profile.yml`:
 
 ``` 
 weather:
-  location: <place_you_live>
-  unit: celsius/fahrenheit
+  city_name: 'YOUR_CITY_NAME'
+  country: 'FR' ' #example
+  unit: celsius *OR* farenheit  
+  api_key: 'YOUR_OpenWeatherMap_KEY_HERE'
 ```
