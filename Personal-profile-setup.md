@@ -6,13 +6,15 @@
 
 ## Introduction 
 
-In OVIA you can use personal information (only if you want) like:
+In Naomi you can use personal information (only if you want) like:
   - Your name (or nickname)
   - Your phone number
   - Your language
   - Your email adress (*deprecated*)
     - your email adress
     - your email account password
+
+**Remember : Personal informations will never be used for commercial/statistics purpose**
   
 **Need help ? come talk on our [discord server](https://discord.gg/cVMrAbj)**
 
@@ -30,10 +32,10 @@ use your favourite editor (Atom, VS, notepad++ ...) and edit the file `~/.jasper
 
 ### Name
 
-the First name will be how OVIA will address you
+the First name will be how Naomi will address you
 
 ``` 
-# First name how OVIA will address you
+# First name how Naomi will address you
 first_name: Yourname
 # Last or Surname
 last_name: Yourlastname
@@ -48,7 +50,7 @@ phone_number: 'xxxxxxxxxxx'
 
 ### Email Adress  - *strongly deprecated*
 
-Use your email adress to send mail with OVIA
+Use your email adress to send mail with Naomi
 
 **:warning: TEXT STORED PASSWORD IS REALLY UNSECURE, You try at your own risk.**
 
@@ -63,7 +65,7 @@ prefers_email: false
 ```
 ### Language
 
-**You have to [compile language](https://github.com/TheOVIAproject/OVIA/wiki/Making-it-work-with-another-Language) before**
+**You have to [compile language](https://github.com/NaomiProject/Naomi/wiki/Making-it-work-with-another-Language) before**
 
 Available one are:
  - **English** (default)
