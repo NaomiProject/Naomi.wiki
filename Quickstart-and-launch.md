@@ -1,10 +1,10 @@
-# To launch Jasper normally
+# To launch Naomi normally
 
 **Need help ? Come talk on [our Discord server](https://discord.gg/cVMrAbj)**
 
 Basically if you want to launch Jasper, open terminal on Linux or your Raspberry Pi device using SSH connexion and type the following commands: 
 
-``cd ~/OVIA/``
+``cd ~/Naomi/``
 
 and then type: 
 
@@ -12,7 +12,7 @@ and then type:
 
 ### Advanced stuff for Developers/Makers
 
-You can launch OVIA with differents arguments using the command line:
+You can launch Naomi with differents arguments using the command line:
 
 here's the syntax:
 
