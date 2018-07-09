@@ -1,16 +1,14 @@
 # How To Configure the Speech To Text engine in the profile.yml file
 
-#### WORK IN PROGRESS
-
 #### WE DO NOT PROVIDE ANY GUARANTEE 
 
 ## Introduction
 
 *What's a STT ?*
 
-STT, for Speech To Text, is a computer program that can analyze voice recording and find out word and sentences said, it's somehow the ears of OVIA.
+STT, for Speech To Text, is a computer program that can analyze voice recording and find out word and sentences said, it's somehow the ears of Naomi.
 
-With **OVIA**, you have access to differents Speech To Text engines:
+With **Naomi**, you have access to differents Speech To Text engines:
 
 | Engine name          | Privacy Respect | Type | Self Hosting | Requests (free account) | Quality | Platform |
 | --------------------- | -------| ------| -------|--------------| --------- | ---------- | 
@@ -25,7 +23,7 @@ With **OVIA**, you have access to differents Speech To Text engines:
 
 For accuracy, really good undestanding and easy to use, online solutions are better
 
-For privacy reasons and to use OVIA without internet access, we recommend to use offline solutions
+For privacy reasons and to use Naomi without internet access, we recommend to use offline solutions
 
 ## Setup TTS in `~/.jasper/profile.yml`
 
