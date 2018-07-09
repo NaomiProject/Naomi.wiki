@@ -1,10 +1,10 @@
-# OVIA audio setup in `profile.yml`
+# Naomi audio setup in `profile.yml`
 
 Help needed for this wiki, incomplete at this moment because of missing informations.
 
 **Need help ? come talk on [our Discord server](https://discord.gg/cVMrAbj)**
 
-You have to choose one of the 2 audio engines availlable on OVIA:
+You have to choose one of the 2 audio engines availlable on Naomi:
 
 * PyAudio
 * Alsa
