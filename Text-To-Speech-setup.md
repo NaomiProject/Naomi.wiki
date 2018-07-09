@@ -6,9 +6,9 @@
 
 *What's a TTS ?*
 
-TTS, stand for Text To Speech, is a software that transform text into speeches, it's the OVIA voice somehow
+TTS, stand for Text To Speech, is a software that transform text into speeches, it's the Naomi voice somehow
 
-OVIA provide support for numerous engines: 
+Naomi provide support for numerous engines: 
 
 | Engine name          | Privacy Respect | Type | Self Hosting | Requests (free account) | Quality | Platform |
 | --------------------- | -------| ------| -------|--------------| --------- | ---------- | 
@@ -114,7 +114,7 @@ flite-tts:
 ###### Install your MaryTTS server
 
 MaryTTS is too heavy and memory-hungry to be installed on a Raspberry Pi, to use it you'll have to setup a server
-[Here are the steps](https://github.com/TheOVIAproject/OVIA/wiki/Making-your-own-marytts-server), or use a server provided by the community or else.
+[Here are the steps](https://github.com/NaomiProject/Naomi/wiki/Making-your-own-marytts-server), or use a server provided by the community or else.
 
 ###### Set it up in `profile.yml`
 
