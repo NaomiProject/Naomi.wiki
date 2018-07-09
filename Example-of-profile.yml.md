@@ -1,10 +1,10 @@
-# This is full example of the OVIA profile.yml
+# This is full example of profile.yml file
 
 This file is located at ~/.jasper/profile.yml
 You can edit it using ```sudo nano ~/.jasper/profile.yml```
 
 ```
-# OVIA and jasper-dev branch profile.yml full example.
+# Naomi and jasper-dev branch profile.yml full example.
 # Celluar Carrier http://www.emailtextmessages.com for more info exampl is Verizon.
 carrier: vtext.com
 
