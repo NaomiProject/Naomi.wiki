@@ -1,6 +1,6 @@
-# How To Change OVIA Default Language manually: 
+# How To Change Default Language manually: 
 
-On OVIA, default language is English en-US
+On Naomi, default language is English en-US
 
 **1. First install the software that allow us to compile .po files (that contain translations):**
 
@@ -8,7 +8,7 @@ On OVIA, default language is English en-US
 
 **2. Then go into the jasper folder:**
 
-- `cd ~/OVIA` 
+- `cd ~/Naomi` 
 
 **3. Launch the following command, that compile every .po files:**
 
@@ -18,7 +18,7 @@ On OVIA, default language is English en-US
 
 - `cd ~/.jasper`
 
-**5. Make sure that you create the profile.yml via the populate.py program in `/home/pi/OVIA/jasper` by checking in the current folder:** 
+**5. Make sure that you create the profile.yml via the populate.py program in `/home/pi/Naomi/jasper` by checking in the current folder:** 
 
 - `ls -a`
 
