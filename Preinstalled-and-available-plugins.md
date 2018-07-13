@@ -1,4 +1,4 @@
-## aomi come with preinstalled plugins:
+## Naomi come with preinstalled plugins:
 
 * Birthday (using Facebook API)
   * **Try it:** "Naomi, do i have Facebook notifications?"
