@@ -157,11 +157,11 @@ Dummy module to handle unknown speech, no triggers.
 * French
 * Deutch 
 
-## OpenWeather
+## Weather
 
-Get weather forecasts from OpenWeatherMap
+Get weather forecasts from Wundeground
 
-To get your API key, you have to create a free account on the [OpenWeatherMap](https://openweathermap.org/) website
+No API key needed :smile: 
 
 **Triggers word are:** *Weather*, *Today*, *Tomorrow*, *Temperature*, *Forecast*
 
@@ -170,13 +170,16 @@ To get your API key, you have to create a free account on the [OpenWeatherMap](h
 **Available languages:**
 * English
 * French
+* German
 
 #### setup Weather in `profile.yml`:
 
+To get your WOEID number: http://woeid.rosselliot.co.nz/
+
 ``` 
 weather:
-  city_name: 'YOUR_CITY_NAME'
-  country: 'FR' ' #example
+  woeid: 'YOUR_WOEID'
+## OR
+  location: 'YOUR_CITY_NAME' 
   unit: celsius *OR* farenheit  
-  api_key: 'YOUR_OpenWeatherMap_KEY_HERE'
 ```
