@@ -10,7 +10,7 @@ This fork is to continue the fine work of the Jasper original developers from th
 
 **We recommend you to install and setup Naomi in the following order:**
 
-1. [How to install](https://github.com/NaomiProject/Naomi/wiki/Installation-steps-for-OVIA)
+1. [How to install](https://github.com/NaomiProject/Naomi/wiki/Naomi-Installation-steps)
 2. [Personal profile setup](https://github.com/NaomiProject/Naomi/wiki/Personal-profile-setup)
 3. [Raspberry Pi only: Audio configuration](https://github.com/NaomiProject/Naomi/wiki/Raspberry-Pi-only:-Audio-Configuration)
 4. [Speech To Text Setup](https://github.com/NaomiProject/Naomi/wiki/Speech-To-Text-setup)
@@ -18,7 +18,7 @@ This fork is to continue the fine work of the Jasper original developers from th
 6. [Audio setup](https://github.com/NaomiProject/Naomi/wiki/Audio-setup)
 7. [Snowboy trigger setup](https://github.com/NaomiProject/Naomi/wiki/Snowboy-hotword-trigger-setup)
 8. [Make it work in another language (if needed)](https://github.com/NaomiProject/Naomi/wiki/Making-it-work-with-another-Language)
-9. [Quickstart and launch Naomi](https://github.com/NaomiProject/Naomi/wiki/Quickstart-and-launch-OVIA)
+9. [Quickstart and launch Naomi](https://github.com/NaomiProject/Naomi/wiki/Quickstart-and-launch)
 10. [Preinstalled plugins and how to use them](https://github.com/NaomiProject/Naomi/wiki/Preinstalled-and-available-plugins)
 
 **Go further:** 
