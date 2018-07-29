@@ -79,7 +79,7 @@ att-stt:
 
 ###### Install Pocketsphinx
 
-[Here are the steps](https://cmusphinx.github.io/wiki/tutorialpocketsphinx/)
+[Here are the steps](https://github.com/aaronchantrill/jasper-client/blob/master/PocketSphinx_setup.md)
 
 ###### Setup `profile.yml`
 
