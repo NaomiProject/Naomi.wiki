@@ -1,5 +1,7 @@
 ### This is work in progress
 
+## Manual installation with sources
+
 **Assumptions:**
 
 1. Your able to connect via ssh
@@ -17,6 +19,9 @@
 7. ```./compile_translations.sh```
 
 **Need help ? come talk on [our Discord server](https://discord.gg/cVMrAbj)**
+
+## Image installation (comming soon 😉) 
+
 
 ## Start with Jasper
 
