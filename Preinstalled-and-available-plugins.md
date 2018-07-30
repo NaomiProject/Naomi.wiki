@@ -27,7 +27,7 @@
   * **Try it:** "Naomi, How’s the weather?… What’s the weather like tomorrow?"
   
 
-**Need help ? come talk on [our Discord server](https://discord.gg/cVMrAbj)**
+**Need help ? come talk on [our Discord server](https://discord.gg/knequ9t)**
 
 ## Birthay
 
