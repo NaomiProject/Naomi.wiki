@@ -22,7 +22,7 @@ the tree should look like this:
 
 We will explain why we need them later.
 
-**Need help ? Come talk with us on [our Discord server](https://discord.gg/cVMrAbj)**
+**Need help ? Come talk with us on [our Discord server](https://discord.gg/knequ9t)**
 
 ## Developer API 
 
