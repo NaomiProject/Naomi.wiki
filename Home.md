@@ -34,7 +34,7 @@ To help you to setup `profile.yml`, [here's an example of how it should looks li
 
 We will be using discord.app for our day to day comms on this project.
 
-[Discord Link]( https://discord.gg/cVMrAbj)
+[Discord Link](https://discord.gg/knequ9t)
 
 Please look around and see what you can do to help, if nothing else create an issue of what you think needs help.  This too is helping.
 
