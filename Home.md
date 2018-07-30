@@ -28,7 +28,7 @@ This fork is to continue the fine work of the Jasper original developers from th
 
 To help you to setup `profile.yml`, [here's an example of how it should looks like](https://github.com/NaomiProject/Naomi/wiki/Example-of-profile.yml) 
 
-**Need more help ? come talk on [our Discord server](https://discord.gg/cVMrAbj)**
+**Need more help ? come talk on [our Discord server](https://discord.gg/knequ9t)**
 
 # Comms INFO:
 
