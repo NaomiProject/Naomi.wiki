@@ -2,7 +2,7 @@
 
 Help needed for this wiki, incomplete at this moment because of missing informations.
 
-**Need help ? come talk on [our Discord server](https://discord.gg/cVMrAbj)**
+**Need help ? come talk on [our Discord server](https://discord.gg/knequ9t)**
 
 You have to choose one of the 2 audio engines availlable on Naomi:
 
