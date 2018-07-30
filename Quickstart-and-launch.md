@@ -1,6 +1,6 @@
 # To launch Naomi normally
 
-**Need help ? Come talk on [our Discord server](https://discord.gg/cVMrAbj)**
+**Need help ? Come talk on [our Discord server](https://discord.gg/knequ9t)**
 
 Basically if you want to launch Jasper, open terminal on Linux or your Raspberry Pi device using SSH connexion and type the following commands: 
 
