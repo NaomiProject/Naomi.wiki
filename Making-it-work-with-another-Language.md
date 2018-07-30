@@ -36,7 +36,7 @@ On Naomi, default language is English en-US
 - **French**: 'fr-FR'
 - **English**: 'en-US' (default) 
 
-**Need help ? Come talk [on our Discord server](https://discord.gg/cVMrAbj)
+**Need help ? Come talk [on our Discord server](https://discord.gg/knequ9t)**
 
 #### Example: 
 
