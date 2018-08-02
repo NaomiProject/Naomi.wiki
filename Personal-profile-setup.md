@@ -10,8 +10,8 @@ In Naomi you can use personal information (only if you want) like:
   - Your name (or nickname)
   - Your phone number
   - Your language
-  - Your email adress (*deprecated*)
-    - your email adress
+  - Your email address
+    - your email address
     - your email account password
 
 **Remember : Personal informations will never be used for commercial/statistics purpose**
@@ -48,9 +48,9 @@ last_name: Yourlastname
 phone_number: 'xxxxxxxxxxx'
 ```
 
-### Email Adress
+### Email Address
 
-Use your email adress to send mail with Naomi
+Use your email address to send mail with Naomi
 
 **:warning: TEXT STORED PASSWORD IS REALLY UNSECURE, You try at your own risk.**
 
