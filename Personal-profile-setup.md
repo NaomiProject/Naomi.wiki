@@ -48,14 +48,13 @@ last_name: Yourlastname
 phone_number: 'xxxxxxxxxxx'
 ```
 
-### Email Adress  - *strongly deprecated*
+### Email Adress
 
 Use your email adress to send mail with Naomi
 
 **:warning: TEXT STORED PASSWORD IS REALLY UNSECURE, You try at your own risk.**
 
 ```
-# Warning GMAIL CONFIG IS UNSECURE PLAIN TEXT STORED PASSWORD
 gmail_address: email@gmail.com
 gmail_password: xxxxxxxx
 
