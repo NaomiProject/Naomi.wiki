@@ -1,6 +1,6 @@
 # PocketSphinx setup
 
-These instructions are for installing pocketsphinx on Debian 9 (Stretch). I will also test on Raspbian Stretch and update this message when finished. These instructions should translate to other distros pretty easily, just changing "apt install" for your package manager.
+These instructions are for installing pocketsphinx on Debian 9 (Stretch). I have also tested on Raspbian Stretch. These instructions should translate to other distros pretty easily. In many cases the package names will be the same, and in other cases you should be able to locate the package by searching for its name or the name of a file within it.
 
 ## test the microphone ("hello, can you hear me?")
 
@@ -8,14 +8,14 @@ You want to make sure that the level indicator at the bottom of the screen goes 
 
 Also, play it back and make sure the audio does not contain any hissing or popping.
 
-We will train PocketSphinx to transcribe this audio later in these instructions.
+We will use Phonetisaurus to prepare PocketSphinx to transcribe this audio later in these instructions.
 ```
 sudo apt install alsa-utils
 alsamixer
 arecord -vv -r16000 -fS16_LE -c1 -d3 test.wav
 aplay test.wav
 ```
-# Install PocketSphinx
+# Install Phonetisaurus
 ## Build and install openfst:
 ```
 sudo apt install gcc g++ make python-pip autoconf libtool
@@ -60,6 +60,7 @@ cp -iv ../.libs/Phonetisaurus.so ./
 sudo python setup.py install
 cd
 ```
+# Install Pockesphinx
 ## Build and install sphinxbase-0.8:
 
 Here we download the latest sphinxbase from github, configure it, and make sure that alsa was picked up in the configuration by saving the output from configure to a log file, then search for "alsa". You should get a result like:
