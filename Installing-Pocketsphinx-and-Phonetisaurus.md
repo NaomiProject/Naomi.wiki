@@ -10,11 +10,83 @@ Also, play it back and make sure the audio does not contain any hissing or poppi
 
 We will use Phonetisaurus to prepare PocketSphinx to transcribe this audio later in these instructions.
 ```
-sudo apt install alsa-utils
-alsamixer
-arecord -vv -r16000 -fS16_LE -c1 -d3 test.wav
-aplay test.wav
+[~]$ sudo apt install alsa-utils
+
+[~]$ alsamixer
+
+[~]$ arecord -vv -r16000 -fS16_LE -c1 -d3 test.wav
+
+[~]$ aplay test.wav
 ```
+If you are on a Raspberry Pi, most likely when you use the arecord command, you will get an error such as "arecord: main:788: audio open error: No such file or directory". This is because the first sound device (device 0) is output only. You will need to specify the recording device. To get a list of recording devices, use "arecord -l". This will return something like this:
+```
+[~]$ arecord -l
+**** List of CAPTURE Hardware Devices ****
+card 1: Phone [PH USB Speaker Phone], device 0: USB Audio [USB Audio]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+```
+This means that audio card 1, subdevice 0 is capable of recording audio. Usually you will either reference the device as hw:1,0 or plughw:1,0. hw:1,0 accesses the device more directly, while plughw:1,0 includes a translation layer allowing it to be used to record in formats that the device does not support natively. You can use "arecord -L" to see which interfaces are available:
+```
+[~]$ arecord -L
+null
+    Discard all samples (playback) or generate zero samples (capture)
+default:CARD=Phone
+    PH USB Speaker Phone, USB Audio
+    Default Audio Device
+sysdefault:CARD=Phone
+    PH USB Speaker Phone, USB Audio
+    Default Audio Device
+dmix:CARD=Phone,DEV=0
+    PH USB Speaker Phone, USB Audio
+    Direct sample mixing device
+dsnoop:CARD=Phone,DEV=0
+    PH USB Speaker Phone, USB Audio
+    Direct sample snooping device
+hw:CARD=Phone,DEV=0
+    PH USB Speaker Phone, USB Audio
+    Direct hardware device without any conversions
+plughw:CARD=Phone,DEV=0
+    PH USB Speaker Phone, USB Audio
+    Hardware device with all software conversions
+```
+
+Use "-D" to specify the device, and "--list-hw-params" to get more information about what formats the device supports:
+```
+[~]$ arecord -Dhw:1,0 --list-hw-params
+Recording WAVE 'stdin' : Unsigned 8 bit, Rate 8000 Hz, Mono
+HW Params of device "hw:1,0":
+--------------------
+ACCESS:  MMAP_INTERLEAVED RW_INTERLEAVED
+FORMAT:  S16_LE
+SUBFORMAT:  STD
+SAMPLE_BITS: 16
+FRAME_BITS: 32
+CHANNELS: 2
+RATE: 16000
+PERIOD_TIME: [1000 8192000]
+PERIOD_SIZE: [16 131072]
+PERIOD_BYTES: [64 524288]
+PERIODS: [2 1024]
+BUFFER_TIME: [2000 16384000]
+BUFFER_SIZE: [32 262144]
+BUFFER_BYTES: [128 1048576]
+TICK_TIME: ALL
+--------------------
+arecord: set_params:1299: Sample format non available
+Available formats:
+- S16_LE
+```
+The important bits here are "CHANNELS: 2", "RATE: 16000" and "Available formats: - S16_LE". The rate and format match the format that Naomi expects audio to be captured in, but we need mono audio, not stereo, so we will most likely need to use the plughw version.
+```
+[~]$ arecord -Dhw:1,0 -vv -r16000 -fS16_LE -c1 -d3 test.wav
+Recording WAVE 'test.wav' : Signed 16 bit Little Endian, Rate 16000 Hz, Mono
+arecord: set_params:1305: Channels count non available
+
+[~]$ arecord -Dplughw:1,0 -vv -r16000 -fS16_LE -c1 -d3 test.wav
+Recording WAVE 'test.wav' : Signed 16 bit Little Endian, Rate 16000 Hz, Mono
+```
+
 # Install Phonetisaurus
 ## Build and install openfst:
 ```
