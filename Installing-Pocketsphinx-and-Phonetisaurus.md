@@ -18,7 +18,7 @@ We will use Phonetisaurus to prepare PocketSphinx to transcribe this audio later
 
 [~]$ aplay test.wav
 ```
-If you are on a Raspberry Pi, most likely when you use the arecord command, you will get an error such as "arecord: main:788: audio open error: No such file or directory". This is because the first sound device (device 0) is output only. You will need to specify the recording device. To get a list of recording devices, use "arecord -l". This will return something like this:
+If you are on a Raspberry Pi, most likely when you use the arecord command, you will get an error such as "arecord: main:788: audio open error: No such file or directory". This is because the first sound device (card 0) is output only. You will need to specify the recording device. To get a list of recording devices, use "arecord -l". This will return something like this:
 ```
 [~]$ arecord -l
 **** List of CAPTURE Hardware Devices ****
