@@ -90,47 +90,41 @@ Recording WAVE 'test.wav' : Signed 16 bit Little Endian, Rate 16000 Hz, Mono
 # Install Phonetisaurus
 ## Build and install openfst:
 ```
-sudo apt install gcc g++ make python-pip autoconf libtool
-wget http://www.openfst.org/twiki/pub/FST/FstDownload/openfst-1.6.9.tar.gz
-tar -zxvf openfst-1.6.9.tar.gz
-cd openfst-1.6.9
-autoreconf -i
-./configure --enable-static --enable-shared --enable-far --enable-lookahead-fsts --enable-const-fsts --enable-pdt --enable-ngram-fsts --enable-linear-fsts --prefix=/usr
-make
-sudo make install
-cd
+[~]$ sudo apt install gcc g++ make python-pip autoconf libtool
+[~]$ wget http://www.openfst.org/twiki/pub/FST/FstDownload/openfst-1.6.9.tar.gz
+[~]$ tar -zxvf openfst-1.6.9.tar.gz
+[~]$ cd openfst-1.6.9
+[~/openfst-1.6.9]$ autoreconf -i
+[~/openfst-1.6.9]$ ./configure --enable-static --enable-shared --enable-far --enable-lookahead-fsts --enable-const-fsts --enable-pdt --enable-ngram-fsts --enable-linear-fsts --prefix=/usr
+[~/openfst-1.6.9]$ make
+[~/openfst-1.6.9]$ sudo make install
+[~/openfst-1.6.9]$ cd
 ```
 
 ## Build and install mitlm-0.4.2:
-Below, when I say "vi x add y" I mean to add the exact line "y" to the file "x" at the logical point.
-
-I added the line "AC_CONFIG_MACRO_DIRS([m4])" to configure.ac on line 12, below "AC_CONFIG_AUX_DUR([build-aux])" and above "AM_INIT_AUTOMAKE([foreign -Wall -Werror])"
-
-I added the line "ACLOCAL_AMFLAGS = -I m4" to Makefile.am on line 11, below "AM_CPPFLAGS = -I$(top_srcdir)/src" and above "AUTOMAKE_OPTIONS = subdir-objects"
-
+Building mitlm is only necessary because we are training our own fst model a little further on.
 ```
-sudo apt install git gfortran autoconf-archive
-git clone https://github.com/mitlm/mitlm.git
-cd mitlm
-vi configure.ac add AC_CONFIG_MACRO_DIRS([m4])
-vi Makefile.am  add ACLOCAL_AMFLAGS = -I m4
-autoreconf -i
-./configure
-make
-sudo make install
-cd
+[~]$ sudo apt install git gfortran autoconf-archive
+[~]$ git clone https://github.com/mitlm/mitlm.git
+[~]$ cd mitlm
+[~/mitlm]$ ./autogen.sh
+[~/mitlm]$ ./configure
+[~/mitlm]$ make
+[~/mitlm]$ sudo make install
+[~/mitlm]$ sudo ldconfig
+[~/mitlm]$ cd
 ```
 ## Build and install Phonetisaurus:
 ```
-git clone https://github.com/AdolfVonKleist/Phonetisaurus.git
-cd Phonetisaurus
-./configure --enable-python
-make
-sudo make install
-cd python
-cp -iv ../.libs/Phonetisaurus.so ./
-sudo python setup.py install
-cd
+[~]$ git clone https://github.com/AdolfVonKleist/Phonetisaurus.git
+[~]$ cd Phonetisaurus
+[~/Phonetisaurus]$ ./configure --enable-python
+[~/Phonetisaurus]$ make
+[~/Phonetisaurus]$ sudo make install
+[~/Phonetisaurus]$ cd python
+[~/Phonetisaurus/python]$ cp -iv ../.libs/Phonetisaurus.so ./
+[~/Phonetisaurus/python]$ sudo python setup.py install
+[~/Phonetisaurus/python]$ cd
 ```
 # Install Pockesphinx
 ## Build and install sphinxbase-0.8:
@@ -182,12 +176,16 @@ sudo ldconfig
 cd
 sudo pip install cmuclmtk
 ```
-## Get the CMUDict
+## Get and format cmudict.dict and train model.fst
+I'm not exactly sure why this is, but apparently it is necessary to reformat the default cmudict.dict file.
+* When there are multiple pronunciations for a word, this removes the trailing "(n)".
+* Then it compresses multiple white spaces into a single space.
+* Then it removes white space from the beginning and end of the line.
+* Finally, it replaces the first space on the line with a tab character.
 ```
-mkdir CMUDict
-cd CMUDict
-wget https://raw.githubusercontent.com/cmusphinx/cmudict/master/cmudict.dict
-cat cmudict.dict | perl -pe 's/([0-9]+)//;s/\s+/ /g;s/^\s+//;s/\s+$//; @_=split(/\s+/); $w=shift(@_);$_=$w."\t".join(" ",@_)."\n";' > cmudict.formatted.dict
+git clone https://github.com/cmusphinx/cmudict.git
+cd cmudict
+cat cmudict.dict | perl -pe 's/^([^\s]*)\(([0-9]+)\)/\1/;s/\s+/ /g;s/^\s+//;s/\s+$//; @_=split(/\s+/); $w=shift(@_);$_=$w."\t".join(" ",@_)."\n";' > cmudict.formatted.dict
 phonetisaurus-train --lexicon cmudict.formatted.dict --seq2_del
 ```
 ## Test:
