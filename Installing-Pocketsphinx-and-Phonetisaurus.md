@@ -126,7 +126,7 @@ Building mitlm is only necessary because we are training our own fst model a lit
 [~/Phonetisaurus/python]$ sudo python setup.py install
 [~/Phonetisaurus/python]$ cd
 ```
-# Install Pockesphinx
+# Install Pocketsphinx
 ## Build and install sphinxbase-0.8:
 
 Here we download the latest sphinxbase from github, configure it, and make sure that alsa was picked up in the configuration by saving the output from configure to a log file, then search for "alsa". You should get a result like:
