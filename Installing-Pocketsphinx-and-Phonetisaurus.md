@@ -135,46 +135,42 @@ Here we download the latest sphinxbase from github, configure it, and make sure 
 * checking for alsa/asoundlib.h... yes
 Then we build and install the result.
 ```
-sudo apt install swig libasound2-dev bison
-git clone https://github.com/cmusphinx/sphinxbase.git
-cd sphinxbase
-./autogen.sh
-./configure |& tee configure.log
-grep -i 'alsa' configure.log
-make
-sudo make install
-cd
+[~]$ sudo apt install swig libasound2-dev bison
+[~]$ git clone https://github.com/cmusphinx/sphinxbase.git
+[~]$ cd sphinxbase
+[~/sphinxbase]$ ./autogen.sh
+[~/sphinxbase]$ ./configure |& tee configure.log
+[~/sphinxbase]$ grep -i 'alsa' configure.log
+[~/sphinxbase]$ make
+[~/sphinxbase]$ sudo make install
+[~/sphinxbase]$ cd
 ```
 ## Build and install pocketsphinx-0.8:
 ```
-git clone https://github.com/cmusphinx/pocketsphinx.git
-cd pocketsphinx
-./autogen.sh
-./configure
-make
-sudo make install
-cd
-which pocketsphinx_continuous
+[~]$ git clone https://github.com/cmusphinx/pocketsphinx.git
+[~]$ cd pocketsphinx
+[~/pocketsphinx]$ ./autogen.sh
+[~/pocketsphinx]$ ./configure
+[~/pocketsphinx]$ make
+[~/pocketsphinx]$ sudo make install
+[~/pocketsphinx]$ cd
 ```
 ## Install python PocketSphinx libary
 Download the old .egg file, convert it to wheel, and install it with pip.
 ```
-sudo pip install wheel
-wget https://pypi.python.org/packages/e1/e8/448fb4ab687ecad1be8708d152eb7ed69455be7740fc5899255be2228b52/pocketsphinx-0.1.3-py2.7-linux-x86_64.egg#md5=1b4ce66e44f53d23c981e789f84edf29`
-python -m wheel convert pocketsphinx-0.1.3-py2.7-linux-x86_64.egg
-pip install ./pocketsphinx-0.1.3-cp27-none-linux_x86_64.whl
+[~]$ sudo pip install pocketsphinx
 ```
 ## Build and install CMUCLMTK
 ```
-sudo apt install subversion
-svn co https://svn.code.sf.net/p/cmusphinx/code/trunk/cmuclmtk/
-cd cmuclmtk
-./autogen.sh
-make
-sudo make install
-sudo ldconfig
-cd
-sudo pip install cmuclmtk
+[~]$ sudo apt install subversion
+[~]$ svn co https://svn.code.sf.net/p/cmusphinx/code/trunk/cmuclmtk/
+[~]$ cd cmuclmtk
+[~/cmuclmtk]$ ./autogen.sh
+[~/cmuclmtk]$ make
+[~/cmuclmtk]$ sudo make install
+[~/cmuclmtk]$ sudo ldconfig
+[~/cmuclmtk]$ cd
+[~]$ sudo pip install cmuclmtk
 ```
 ## Get and format cmudict.dict and train model.fst
 I'm not exactly sure why this is, but apparently it is necessary to reformat the default cmudict.dict file.
@@ -183,35 +179,36 @@ I'm not exactly sure why this is, but apparently it is necessary to reformat the
 * Then it removes white space from the beginning and end of the line.
 * Finally, it replaces the first space on the line with a tab character.
 ```
-git clone https://github.com/cmusphinx/cmudict.git
-cd cmudict
-cat cmudict.dict | perl -pe 's/^([^\s]*)\(([0-9]+)\)/\1/;s/\s+/ /g;s/^\s+//;s/\s+$//; @_=split(/\s+/); $w=shift(@_);$_=$w."\t".join(" ",@_)."\n";' > cmudict.formatted.dict
-phonetisaurus-train --lexicon cmudict.formatted.dict --seq2_del
+[~]$ git clone https://github.com/cmusphinx/cmudict.git
+[~]$ cd cmudict
+[~/cmudict]$ cat cmudict.dict | perl -pe 's/^([^\s]*)\(([0-9]+)\)/\1/;s/\s+/ /g;s/^\s+//;s/\s+$//; @_=split(/\s+/); $w=shift(@_);$_=$w."\t".join(" ",@_)."\n";' > cmudict.formatted.dict
+[~/cmudict]$ phonetisaurus-train --lexicon cmudict.formatted.dict --seq2_del
 ```
 ## Test:
 ```
-vi test_reference.txt
-<s> hello can you hear me </s>
+[~]$ mkdir test
+[~]$ cd test
+[~/test]$ echo "<s> hello can you hear me </s>" > test_reference.txt
 ```
 ### Create test.vocab
 ```
-text2wfreq < test_reference.txt | wfreq2vocab > test.vocab
+[~/test]$ text2wfreq < test_reference.txt | wfreq2vocab > test.vocab
 ```
 ### Create test.idngram
 ```
-text2idngram -vocab test.vocab -idngram test.idngram < test_reference.txt
+[~/test]$ text2idngram -vocab test.vocab -idngram test.idngram < test_reference.txt
 ```
 ### Create test.lm
 ```
-idngram2lm -vocab_type 0 -idngram test.idngram -vocab test.vocab -arpa test.lm
+[~/test]$ idngram2lm -vocab_type 0 -idngram test.idngram -vocab test.vocab -arpa test.lm
 ```
 ### Create test.formatted.dict
 ```
-phonetisaurus-g2pfst --model=/home/jasper/CMUDict/train/model.fst --nbest=1 --beam=1000 --thresh=99.0 --accumulate=true --pmass=0.85 --nlog_probs=false --wordlist=./test.vocab > test.dict
-cat test.dict | sed -rne '/^([[:lower:]])+\s/p' | perl -pe 's/([0-9])+//g;s/\s+/ /g;@_=split(/\s+/);$w=shift(@_);$_=$w."\t".join(" ",@_)."\n";' > test.formatted.dict
+[~/test]$ phonetisaurus-g2pfst --model=`ls ~/cmudict/train/model.fst` --nbest=1 --beam=1000 --thresh=99.0 --accumulate=true --pmass=0.85 --nlog_probs=false --wordlist=./test.vocab > test.dict
+[~/test]$ cat test.dict | sed -rne '/^([[:lower:]])+\s/p' | perl -pe 's/([0-9])+//g;s/\s+/ /g;@_=split(/\s+/);$w=shift(@_);$_=$w."\t".join(" ",@_)."\n";' > test.formatted.dict
 ```
 ## Test with audio file:
-`pocketsphinx_continuous -hmm ~/pocketsphinx/model/en-us/en-us -lm ./test.lm -dict ./test.formatted.dict -samprate 16000/8000/48000 -infile test.wav 2>/dev/null`
+`[~/test]$ pocketsphinx_continuous -hmm ~/pocketsphinx/model/en-us/en-us -lm ./test.lm -dict ./test.formatted.dict -samprate 16000/8000/48000 -infile test.wav 2>/dev/null`
 
 ## Test with microphone:
-`pocketsphinx_continuous -hmm ~/pocketsphinx/model/en-us/en-us -lm ./test.lm -dict ./test.formatted.dict -samprate 16000/8000/48000 -inmic yes 2>/dev/null`
+`[~/test]$ pocketsphinx_continuous -hmm ~/pocketsphinx/model/en-us/en-us -lm ./test.lm -dict ./test.formatted.dict -samprate 16000/8000/48000 -inmic yes 2>/dev/null`
