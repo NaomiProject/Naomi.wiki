@@ -53,7 +53,7 @@ plughw:CARD=Phone,DEV=0
 
 Use "-D" to specify the device, and "--list-hw-params" to get more information about what formats the device supports:
 ```
-[~]$ arecord -Dhw:1,0 --list-hw-params
+[~]$ arecord -Dhw:1,0 --dump-hw-params
 Recording WAVE 'stdin' : Unsigned 8 bit, Rate 8000 Hz, Mono
 HW Params of device "hw:1,0":
 --------------------
