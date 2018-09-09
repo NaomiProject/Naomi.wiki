@@ -23,16 +23,16 @@
 ## Image installation (comming soon 😉) 
 
 
-## Start with Jasper
+## Running Naomi
 
 Once you've downloaded/installed Naomi and its dependencies, you'll soon able to use it, but first, add your crendencial by
 launching theses commands:
 
-`cd jasper`
+`cd naomi`
 
 then:
 
-`python populate.py`
+`python2 populate.py`
 
 This program will guide you by creating a profile to use Naomi.
 
