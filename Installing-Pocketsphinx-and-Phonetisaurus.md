@@ -155,10 +155,12 @@ Then we build and install the result.
 [~/pocketsphinx]$ sudo make install
 [~/pocketsphinx]$ cd
 ```
-## Install python PocketSphinx libary
-Download the old .egg file, convert it to wheel, and install it with pip.
+## Install python PocketSphinx library
 ```
-[~]$ sudo pip install pocketsphinx
+[~]$ git clone --recursive https://github.com/cmusphinx/pocketsphinx-python.git
+[~]$ cd pocketsphinx-python/
+[~/pocketsphinx-python]$ sudo python setup.py install
+[~/pocketsphinx-python]$ cd
 ```
 ## Build and install CMUCLMTK
 ```
