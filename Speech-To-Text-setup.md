@@ -15,17 +15,19 @@ With **Naomi**, you have access to differents Speech To Text engines:
 | *[Wit.ai](https://wit.ai/)* | 👎 | **On**line | NO | Unlimited | Really good | Any |
 | *[Google Cloud STT](https://cloud.google.com/speech-to-text/)* | 👎 | **On**line | NO | **?** | Really good | Any |
 | *[AT&T Speech API](https://developer.att.com/blog/at-amp-t-text-to-speech-and-speech-to-text-api-tutorial)* | 👎 | **On**line | NO | **?** | **?** | Any |
+| *[IBM Watson](https://www.ibm.com/watson/services/speech-to-text/)* | 👎 | **On**line | NO | **?** | **?** | Any |
 | *[Pocketsphinx](https://github.com/cmusphinx/pocketsphinx)* | 👍 | **Off**line | **YES** | Unlimited | **?** | Linux 🐧 |
+| *[Mozilla DeepSpeech](https://github.com/mozilla/DeepSpeech)* | 👍 | **Off**line | **YES** | Unlimited | **?** | Linux 🐧 |
 | *[Julius](http://julius.osdn.jp/en_index.php)* | 👍  | **Off**line | **YES** | Unlimited | **?** | Linux 🐧 |
 | *[Kaldi](http://kaldi-asr.org/)* | 👍  | **On**line | **YES** | Unlimited | **?** | Linux 🐧 |
 
 #### **"?" Meaning never tested or unknown data**
 
-For accuracy, really good undestanding and easy to use, online solutions are better
+Online solutions are generally easier to set up and more accurate, but may require paying a small monthly bill to the provider. If the provider changes their API, you will either need to fix the API yourself or wait until someone on the Naomi project has time to do it. Using an online solution necessarily requires you to share voice information with a third party, who may use that information for purposes you don't anticipate. For better privacy, we recommend using an offline solution. Even if you aren't concerned about privacy, we recommend using an offline solution for passive listening since most cloud STT providers charge for each audio recording processed.
 
-For privacy reasons and to use Naomi without internet access, we recommend to use offline solutions
+To use Naomi without always-on internet access, you must use an offline solution.
 
-## Setup TTS in `~/.jasper/profile.yml`
+## Setup STT in `~/.naomi/profile.yml`
 
 if you have a `profile.yml` file, edit it with any text editor (Nano, Atom, VS code ...) copy the line of *the* speech To Text engine you want to use and add your token if needed
 
@@ -41,7 +43,8 @@ To edit it with nano (installed by default on Raspbian for Raspberry Pi), using 
 
 You'll need a token you can get for free by registering an account on the [Wit.ai website](https://wit.ai/) 
 
-```# Speech To Text engine with witai-stt example
+###### Setup `profile.yml`
+```
 active_stt:
   engine: witai-stt
 
@@ -54,6 +57,7 @@ You'll need a token you can get for free by registering an account on the [Googl
 
 ❗️ **don't forget to enable billing, even if you use the free account, you have to enable it** ❗️
 
+###### Setup `profile.yml`
 ```
 active_stt: 
   engine: google-stt
@@ -65,6 +69,7 @@ google-stt:
 
 You'll need a token you can get for free by registering an account on the [AT&T developer program website](https://developer.att.com/blog/at-amp-t-text-to-speech-and-speech-to-text-api-tutorial) 
 
+###### Setup `profile.yml`
 ```
 active_stt: 
   engine: att-stt
@@ -73,13 +78,37 @@ att-stt:
   app_key: <your_app_key_here>
   app_secret: <your_app_secret_here>
 ``` 
+
+#### IBM Watson
+
+Speech-To-Text implementation which relies on the IBM Watson Speech To Text API.
+
+This implementation requires an IBM Cloud Speech-To-Text API key to be present in profile.yml
+
+To obtain an API key:
+1. Sign up for a free IBM Cloud Account: https://console.bluemix.net/registration/
+2. Create a Speech-To-Text Instance through the IBM Cloud console: https://console.bluemix.net/catalog/services/speech-to-text
+3. Select your Speech-To-Text Instance and Click Service Credentials.
+4. Click New Credential. Name Credential "OVIA Credential" or appropriate.
+5. Add your credential username/password to your profile.yml.
+6. Set the value of the 'stt_engine' key in your profile.yml to 'watson'
+
+###### Setup `profile.yml`
+```
+        stt_engine: watson
+        watson_stt:
+            username: <YOUR_API_USERNAME>
+            password: <YOUR_API_PASSWORD>
+            model: en-US_BroadbandModel
+```
+
 ### Offline solutions
 
 #### Pocketsphinx
 
 ###### Install Pocketsphinx
 
-[Here are the steps](https://github.com/aaronchantrill/jasper-client/blob/master/PocketSphinx_setup.md)
+[Here are the steps](https://github.com/NaomiProject/Naomi/wiki/Installing-Pocketsphinx-and-Phonetisaurus)
 
 ###### Setup `profile.yml`
 
@@ -90,7 +119,27 @@ active_stt:
 #If none, it'll use the default directory instead
 pocketsphinx:
   hmm_dir: <your_pocketsphinx_vocabulary_model_here>
+  fst_model: <your_finite_state_transducer_model_here>
+  phonetisaurus_executeable: <phonetisaurus_g2p -or- phonetisaurus_g2pfst>
 ``` 
+
+#### Mozilla DeepSpeech
+
+**Note that Mozilla DeepSpeech does not currently run well on the Raspberry Pi. We are working on getting a stripped down version running on the Raspberry Pi 3B/3B+.**
+
+###### Install DeepSpeech
+
+[Here are the steps](https://github.com/NaomiProject/Naomi/wiki/Installing-Mozilla-DeepSpeech)
+
+###### Setup `profile.yml`
+```
+active_stt: deepspeech-stt
+deepspeech:
+  model: '<path to your output_graph.pb file>'
+  alphabet: '<path to your alphabet.txt file>'
+  language_model: '<path to your lm.binary file>'
+  trie: '<path to your trie file>'
+```
 
 #### Julius
 
