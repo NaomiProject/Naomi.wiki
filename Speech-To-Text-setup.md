@@ -12,14 +12,14 @@ With **Naomi**, you have access to differents Speech To Text engines:
 
 | Engine name          | Privacy Respect | Type | Self Hosting | Requests (free account) | Quality | Platform |
 | --------------------- | -------| ------| -------|--------------| --------- | ---------- | 
-| *[Wit.ai](https://wit.ai/)* | 👎 | **On**line | NO | Unlimited | Really good | Any |
-| *[Google Cloud STT](https://cloud.google.com/speech-to-text/)* | 👎 | **On**line | NO | **?** | Really good | Any |
-| *[AT&T Speech API](https://developer.att.com/blog/at-amp-t-text-to-speech-and-speech-to-text-api-tutorial)* | 👎 | **On**line | NO | **?** | **?** | Any |
-| *[IBM Watson](https://www.ibm.com/watson/services/speech-to-text/)* | 👎 | **On**line | NO | **?** | **?** | Any |
-| *[Pocketsphinx](https://github.com/cmusphinx/pocketsphinx)* | 👍 | **Off**line | **YES** | Unlimited | **?** | Linux 🐧 |
-| *[Mozilla DeepSpeech](https://github.com/mozilla/DeepSpeech)* | 👍 | **Off**line | **YES** | Unlimited | **?** | Linux 🐧 |
-| *[Julius](http://julius.osdn.jp/en_index.php)* | 👍  | **Off**line | **YES** | Unlimited | **?** | Linux 🐧 |
-| *[Kaldi](http://kaldi-asr.org/)* | 👍  | **On**line | **YES** | Unlimited | **?** | Linux 🐧 |
+| *[Wit.ai](#witai)* | 👎 | **On**line | NO | Unlimited | Really good | Any |
+| *[Google Cloud STT](#google-cloud-stt)* | 👎 | **On**line | NO | **?** | Really good | Any |
+| *[AT&T Speech API](#att-stt)* | 👎 | **On**line | NO | **?** | **?** | Any |
+| *[IBM Watson](#ibm-watson)* | 👎 | **On**line | NO | **?** | **?** | Any |
+| *[Pocketsphinx](#pocketsphinx)* | 👍 | **Off**line | **YES** | Unlimited | **?** | Linux 🐧 |
+| *[Mozilla DeepSpeech](#mozilla-deepspeech)* | 👍 | **Off**line | **YES** | Unlimited | **?** | Linux 🐧 |
+| *[Julius](#julius)* | 👍  | **Off**line | **YES** | Unlimited | **?** | Linux 🐧 |
+| *[Kaldi](#kaldi-server)* | 👍  | **On**line | **YES** | Unlimited | **?** | Linux 🐧 |
 
 #### **"?" Meaning never tested or unknown data**
 
@@ -33,13 +33,15 @@ if you have a `profile.yml` file, edit it with any text editor (Nano, Atom, VS c
 
 To edit it with nano (installed by default on Raspbian for Raspberry Pi), using SSH connection: 
 
-`sudo nano ~/.naomi/profile.yml`
+`nano ~/.naomi/profile.yml`
 
 **Need help ? Come talk on [our discord server](https://discord.gg/cVMrAbj)**
 
 ### Online solutions
 
 #### Wit.ai
+
+[https://wit.ai/](https://wit.ai/)
 
 You'll need a token you can get for free by registering an account on the [Wit.ai website](https://wit.ai/) 
 
@@ -52,6 +54,8 @@ witai-stt:
   access_token: <YOUR_WITAI_TOKEN_HERE>
 ``` 
 #### Google Cloud STT 
+
+[https://cloud.google.com/speech-to-text/](https://cloud.google.com/speech-to-text/)
 
 You'll need a token you can get for free by registering an account on the [Google cloud website](https://cloud.google.com/speech-to-text/) 
 
@@ -67,6 +71,8 @@ google-stt:
 ``` 
 #### AT&T STT
 
+[https://developer.att.com/blog/at-amp-t-text-to-speech-and-speech-to-text-api-tutorial](https://developer.att.com/blog/at-amp-t-text-to-speech-and-speech-to-text-api-tutorial)
+
 You'll need a token you can get for free by registering an account on the [AT&T developer program website](https://developer.att.com/blog/at-amp-t-text-to-speech-and-speech-to-text-api-tutorial) 
 
 ###### Setup `profile.yml`
@@ -80,6 +86,8 @@ att-stt:
 ``` 
 
 #### IBM Watson
+
+[https://www.ibm.com/watson/services/speech-to-text/](https://www.ibm.com/watson/services/speech-to-text/)
 
 Speech-To-Text implementation which relies on the IBM Watson Speech To Text API.
 
@@ -106,6 +114,8 @@ To obtain an API key:
 
 #### Pocketsphinx
 
+[https://github.com/cmusphinx/pocketsphinx](https://github.com/cmusphinx/pocketsphinx)
+
 ###### Install Pocketsphinx
 
 [Here are the steps](https://github.com/NaomiProject/Naomi/wiki/Installing-Pocketsphinx-and-Phonetisaurus)
@@ -125,6 +135,8 @@ pocketsphinx:
 
 #### Mozilla DeepSpeech
 
+[https://github.com/mozilla/DeepSpeech](https://github.com/mozilla/DeepSpeech)
+
 **Note that Mozilla DeepSpeech does not currently run well on the Raspberry Pi. We are working on getting a stripped down version running on the Raspberry Pi 3B/3B+.**
 
 ###### Install DeepSpeech
@@ -143,9 +155,13 @@ deepspeech:
 
 #### Julius
 
+[http://julius.osdn.jp/en_index.php](http://julius.osdn.jp/en_index.php)
+
 **Note that you will need to train your own acoustic model, which is a very complex task that we do not provide support for.**
 
 ###### Install Julius
+
+[http://julius.osdn.jp/en_index.php](http://julius.osdn.jp/en_index.php)
 
 [Here are the steps](https://julius.osdn.jp/juliusbook/en/desc_install.html)
 
@@ -161,6 +177,8 @@ julius:
 ``` 
 
 #### Kaldi server
+
+[http://kaldi-asr.org/](http://kaldi-asr.org/)
 
 ###### Learn how to setup a kaldi server [here](http://kaldi-asr.org/doc/)
 
