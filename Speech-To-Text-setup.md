@@ -103,11 +103,12 @@ To obtain an API key:
 
 ###### Setup `profile.yml`
 ```
-        stt_engine: watson
-        watson_stt:
-            username: <YOUR_API_USERNAME>
-            password: <YOUR_API_PASSWORD>
-            model: en-US_BroadbandModel
+active_stt:
+  engine: watson
+watson_stt:
+  username: <YOUR_API_USERNAME>
+  password: <YOUR_API_PASSWORD>
+  model: en-US_BroadbandModel
 ```
 
 ### Offline solutions
@@ -145,7 +146,8 @@ pocketsphinx:
 
 ###### Setup `profile.yml`
 ```
-active_stt: deepspeech-stt
+active_stt:
+  engine: deepspeech-stt
 deepspeech:
   model: '<path to your output_graph.pb file>'
   alphabet: '<path to your alphabet.txt file>'
