@@ -33,7 +33,7 @@ if you have a `profile.yml` file, edit it with any text editor (Nano, Atom, VS c
 
 To edit it with nano (installed by default on Raspbian for Raspberry Pi), using SSH connection: 
 
-`sudo nano ~/.jasper/profile.yml`
+`sudo nano ~/.naomi/profile.yml`
 
 **Need help ? Come talk on [our discord server](https://discord.gg/cVMrAbj)**
 
