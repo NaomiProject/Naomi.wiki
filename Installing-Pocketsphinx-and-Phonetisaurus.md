@@ -136,29 +136,26 @@ Here we download the latest sphinxbase from github, configure it, and make sure 
 Then we build and install the result.
 ```
 [~]$ sudo apt install swig libasound2-dev bison
-[~]$ git clone https://github.com/cmusphinx/sphinxbase.git
-[~]$ cd sphinxbase
-[~/sphinxbase]$ ./autogen.sh
-[~/sphinxbase]$ ./configure |& tee configure.log
-[~/sphinxbase]$ grep -i 'alsa' configure.log
-[~/sphinxbase]$ make
-[~/sphinxbase]$ sudo make install
-[~/sphinxbase]$ cd
+[~]$ git clone --recursive https://github.com/cmusphinx/pocketsphinx-python.git
+[~]$ cd pocketspinx-python/sphinxbase
+[~/pocketsphinx-python/sphinxbase]$ ./autogen.sh
+[~/pocketsphinx-python/sphinxbase]$ ./configure |& tee configure.log
+[~/pocketsphinx-python/sphinxbase]$ grep -i 'alsa' configure.log
+[~/pocketsphinx-python/sphinxbase]$ make
+[~/pocketsphinx-python/sphinxbase]$ sudo make install
+[~/pocketsphinx-python/sphinxbase]$ cd ..
 ```
 ## Build and install pocketsphinx-0.8:
 ```
-[~]$ git clone https://github.com/cmusphinx/pocketsphinx.git
-[~]$ cd pocketsphinx
-[~/pocketsphinx]$ ./autogen.sh
-[~/pocketsphinx]$ ./configure
-[~/pocketsphinx]$ make
-[~/pocketsphinx]$ sudo make install
-[~/pocketsphinx]$ cd
+[~/pocketsphinx-python]$ cd pocketsphinx
+[~/pocketsphinx-python/pocketsphinx]$ ./autogen.sh
+[~/pocketsphinx-python/pocketsphinx]$ ./configure
+[~/pocketsphinx-python/pocketsphinx]$ make
+[~/pocketsphinx-python/pocketsphinx]$ sudo make install
+[~/pocketsphinx-python/pocketsphinx]$ cd ..
 ```
 ## Install python PocketSphinx library
 ```
-[~]$ git clone --recursive https://github.com/cmusphinx/pocketsphinx-python.git
-[~]$ cd pocketsphinx-python/
 [~/pocketsphinx-python]$ sudo python setup.py install
 [~/pocketsphinx-python]$ cd
 ```
