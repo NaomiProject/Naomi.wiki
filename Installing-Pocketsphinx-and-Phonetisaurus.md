@@ -126,7 +126,22 @@ Building mitlm is only necessary because we are training our own fst model a lit
 [~/Phonetisaurus/python]$ sudo python setup.py install
 [~/Phonetisaurus/python]$ cd
 ```
+
+# Build and install CMUCLMTK
+```
+[~]$ sudo apt install subversion
+[~]$ svn co https://svn.code.sf.net/p/cmusphinx/code/trunk/cmuclmtk/
+[~]$ cd cmuclmtk
+[~/cmuclmtk]$ ./autogen.sh
+[~/cmuclmtk]$ make
+[~/cmuclmtk]$ sudo make install
+[~/cmuclmtk]$ sudo ldconfig
+[~/cmuclmtk]$ cd
+[~]$ sudo pip install cmuclmtk
+```
+
 # Install Pocketsphinx
+
 ## Build and install sphinxbase-0.8:
 
 Here we download the latest sphinxbase from github, configure it, and make sure that alsa was picked up in the configuration by saving the output from configure to a log file, then search for "alsa". You should get a result like:
@@ -157,31 +172,18 @@ Then we build and install the result.
 ## Install python PocketSphinx library
 ```
 [~/pocketsphinx-python]$ sudo python setup.py install
-[~/pocketsphinx-python]$ cd
 ```
-## Build and install CMUCLMTK
-```
-[~]$ sudo apt install subversion
-[~]$ svn co https://svn.code.sf.net/p/cmusphinx/code/trunk/cmuclmtk/
-[~]$ cd cmuclmtk
-[~/cmuclmtk]$ ./autogen.sh
-[~/cmuclmtk]$ make
-[~/cmuclmtk]$ sudo make install
-[~/cmuclmtk]$ sudo ldconfig
-[~/cmuclmtk]$ cd
-[~]$ sudo pip install cmuclmtk
-```
-## Get and format cmudict.dict and train model.fst
+## Format cmudict.dict and train model.fst
 I'm not exactly sure why this is, but apparently it is necessary to reformat the default cmudict.dict file.
 * When there are multiple pronunciations for a word, this removes the trailing "(n)".
 * Then it compresses multiple white spaces into a single space.
 * Then it removes white space from the beginning and end of the line.
 * Finally, it replaces the first space on the line with a tab character.
 ```
-[~]$ git clone https://github.com/cmusphinx/cmudict.git
-[~]$ cd cmudict
-[~/cmudict]$ cat cmudict.dict | perl -pe 's/^([^\s]*)\(([0-9]+)\)/\1/;s/\s+/ /g;s/^\s+//;s/\s+$//; @_=split(/\s+/); $w=shift(@_);$_=$w."\t".join(" ",@_)."\n";' > cmudict.formatted.dict
-[~/cmudict]$ phonetisaurus-train --lexicon cmudict.formatted.dict --seq2_del
+[~/pocketsphinx-python]$ cd pocketsphinx/model/en-us
+[~/pocketsphinx-python/pocketsphinx/model/en-us]$ cat cmudict-en-us.dict | perl -pe 's/^([^\s]*)\(([0-9]+)\)/\1/;s/\s+/ /g;s/^\s+//;s/\s+$//; @_=split(/\s+/); $w=shift(@_);$_=$w."\t".join(" ",@_)."\n";' > cmudict-en-us.formatted.dict
+[~/pocketsphinx-python/pocketsphinx/model/en-us]$ phonetisaurus-train --lexicon cmudict-en-us.formatted.dict --seq2_del
+[~/pocketsphinx-python/pocketsphinx/model/en-us]$ cd
 ```
 ## Test:
 ```
@@ -203,7 +205,7 @@ I'm not exactly sure why this is, but apparently it is necessary to reformat the
 ```
 ### Create test.formatted.dict
 ```
-[~/test]$ phonetisaurus-g2pfst --model=`ls ~/cmudict/train/model.fst` --nbest=1 --beam=1000 --thresh=99.0 --accumulate=true --pmass=0.85 --nlog_probs=false --wordlist=./test.vocab > test.dict
+[~/test]$ phonetisaurus-g2pfst --model=`ls ~/pocketsphinx-python/pocketsphinx/model/en-us/train/model.fst` --nbest=1 --beam=1000 --thresh=99.0 --accumulate=true --pmass=0.85 --nlog_probs=false --wordlist=./test.vocab > test.dict
 [~/test]$ cat test.dict | sed -rne '/^([[:lower:]])+\s/p' | perl -pe 's/([0-9])+//g;s/\s+/ /g;@_=split(/\s+/);$w=shift(@_);$_=$w."\t".join(" ",@_)."\n";' > test.formatted.dict
 ```
 ## Test with audio file:
