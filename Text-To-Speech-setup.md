@@ -12,15 +12,15 @@ Naomi provide support for numerous engines:
 
 | Engine name          | Privacy Respect | Type | Self Hosting | Requests (free account) | Quality | Platform |
 | --------------------- | -------| ------| -------|--------------| --------- | ---------- | 
-| *Google TTS*  | :-1: | **On**line  |     NO   |   50/day     |    Perfect | Any|
-| *Microsoft TTS* | :-1: | **On**line  |    NO    |   5000/month |    Perfect  | Any |
-| *Festival*          | :+1: | **Off**line | **Yes**  | Unlimited | Good  | Linux :penguin: |
-|*Espeak*    | :+1: | **Off**line | **Yes** | Unlimited | Bad | Linux  :penguin: |
-| *SvoxPico*   | :+1: | **Off**line | **Yes** | Unlimited | Really good | Linux  :penguin: |
-| *Flite*    | :+1:  | **Off**line | **Yes** | Unlimited | ? | Linux  :penguin: |
-| *mary TTS*  |:+1: | **On**line| **Yes** | Unlimited |Really good | Linux  :penguin: |
-| *SayOSX*   | :+1: | **Off**line | **Yes** | Unlimited |Perfect |Mac OSX only |
-|*Cereproc*  | :+1: | **On**line | **Yes** |Unlimited | Really good| Any | 
+| [*Google TTS*](#google-tts)  | :-1: | **On**line  |     NO   |   50/day     |    Perfect | Any|
+| [*Microsoft TTS*](#microsoft-tts) | :-1: | **On**line  |    NO    |   5000/month |    Perfect  | Any |
+| [*Festival*](#festival)          | :+1: | **Off**line | **Yes**  | Unlimited | Good  | Linux :penguin: |
+| [*Espeak*](#espeak)    | :+1: | **Off**line | **Yes** | Unlimited | Bad | Linux  :penguin: |
+| [*SvoxPico*](#svoxpico)   | :+1: | **Off**line | **Yes** | Unlimited | Really good | Linux  :penguin: |
+| [*Flite*](#flite)    | :+1:  | **Off**line | **Yes** | Unlimited | ? | Linux  :penguin: |
+| [*mary TTS*](#mary-tts)  |:+1: | **On**line| **Yes** | Unlimited |Really good | Linux  :penguin: |
+| [*SayOSX*](#sayosx)   | :+1: | **Off**line | **Yes** | Unlimited |Perfect |Mac OSX only |
+| [*Cereproc*](#cereproc)  | :+1: | **On**line | **Yes** |Unlimited | Really good| Any | 
 
 ## Setup TTS  in `~/.jasper/profile.yml`
 
@@ -34,12 +34,14 @@ To edit it with nano (installed by default on Raspbian for Raspberry Pi), using 
 
 #### Google TTS
 
+###### Set it up in `profile.yml`
 ```
 tts_engine: google-tts
 ```
 
 #### Microsoft TTS
 
+###### Set it up in `profile.yml`
 ```
 tts_engine: mstranslator-tts
 ```
@@ -97,7 +99,9 @@ tts_engine: pico-tts
 
 ###### Install Flite
 
-[Here are the steps](http://www.festvox.org/flite/)
+`sudo apt install flite`
+
+[Here are the steps for installing from source and/or installing additional voices](http://www.festvox.org/flite/)
 
 ###### Set it up in `profile.yml`
 
@@ -114,7 +118,7 @@ flite-tts:
 ###### Install your MaryTTS server
 
 MaryTTS is too heavy and memory-hungry to be installed on a Raspberry Pi, to use it you'll have to setup a server
-[Here are the steps](https://github.com/NaomiProject/Naomi/wiki/Making-your-own-marytts-server), or use a server provided by the community or else.
+[here are the steps](https://github.com/NaomiProject/Naomi/wiki/Making-your-own-marytts-server) or use a server provided by the community.
 
 ###### Set it up in `profile.yml`
 
