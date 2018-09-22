@@ -143,18 +143,11 @@ Building mitlm is only necessary because we are training our own fst model a lit
 
 ## Build and install sphinxbase-0.8:
 
-Here we download the latest sphinxbase from github, configure it, and make sure that alsa was picked up in the configuration by saving the output from configure to a log file, then search for "alsa". You should get a result like:
-* checking alsa/asoundlib.h usability... yes
-* checking alsa/asoundlib.h presence... yes
-* checking for alsa/asoundlib.h... yes
-Then we build and install the result.
 ```
 [~]$ sudo apt install swig libasound2-dev bison
 [~]$ git clone --recursive https://github.com/cmusphinx/pocketsphinx-python.git
 [~]$ cd pocketsphinx-python/sphinxbase
 [~/pocketsphinx-python/sphinxbase]$ ./autogen.sh
-[~/pocketsphinx-python/sphinxbase]$ ./configure |& tee configure.log
-[~/pocketsphinx-python/sphinxbase]$ grep -i 'alsa' configure.log
 [~/pocketsphinx-python/sphinxbase]$ make
 [~/pocketsphinx-python/sphinxbase]$ sudo make install
 [~/pocketsphinx-python/sphinxbase]$ cd ..
