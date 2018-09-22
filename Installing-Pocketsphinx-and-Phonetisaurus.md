@@ -97,7 +97,7 @@ Recording WAVE 'test.wav' : Signed 16 bit Little Endian, Rate 16000 Hz, Mono
 [~/openfst-1.6.9]$ autoreconf -i
 [~/openfst-1.6.9]$ ./configure --enable-static --enable-shared --enable-far --enable-lookahead-fsts --enable-const-fsts --enable-pdt --enable-ngram-fsts --enable-linear-fsts --prefix=/usr
 [~/openfst-1.6.9]$ make
-[~/openfst-1.6.9]$ sudo make install
+[~/openfst-1.6.9]$ sudo checkconfig -D make install
 [~/openfst-1.6.9]$ cd
 ```
 
@@ -108,7 +108,6 @@ Building mitlm is only necessary because we are training our own fst model a lit
 [~]$ git clone https://github.com/mitlm/mitlm.git
 [~]$ cd mitlm
 [~/mitlm]$ ./autogen.sh
-[~/mitlm]$ ./configure
 [~/mitlm]$ make
 [~/mitlm]$ sudo make install
 [~/mitlm]$ sudo ldconfig
