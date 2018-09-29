@@ -209,3 +209,13 @@ I'm not exactly sure why this is, but apparently it is necessary to reformat the
 ```
 [~/test]$ pocketsphinx_continuous -hmm ~/pocketsphinx-python/pocketsphinx/model/en-us/en-us -lm ./test.lm -dict ./test.formatted.dict -samprate 16000/8000/48000 -inmic yes 2>/dev/null
 ```
+
+Here's what this section of the profile.yml looks like
+```
+active_stt:
+  engine: sphinx
+pocketsphinx:
+  fst_model: /home/pi/pocketsphinx-python/pocketsphinx/model/en-us/train/model.fst
+  hmm_dir: /home/pi/pocketsphinx-python/pocketsphinx/model/en-us/en-us
+  phonetisaurus_executable: phonetisaurus-g2pfst
+```
