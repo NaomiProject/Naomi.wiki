@@ -4,8 +4,8 @@
 
 **Assumptions:**
 
-1. Your able to connect via ssh
-2. You have ran through ```sudo raspi-config```
+1. You're able to connect via ssh
+2. You have finished setting up your pi with ```sudo raspi-config```
 3. You have internet for the pi
 
 ### Instructions
@@ -25,7 +25,7 @@
 
 ## Running Naomi
 
-You'll be able to use Naomi once you've downloaded/installed it and its dependencies, but first you must create a configuration file locates at ~/.naomi/profile.py. You do this by running the Populate.py program.
+You'll be able to use Naomi once you've downloaded/installed it and its dependencies, but first you must create a configuration file located at ~/.naomi/profile.py. You do this by running the Populate.py program.
 
 `[~]$ cd Naomi`
 
