@@ -25,23 +25,21 @@
 
 ## Running Naomi
 
-Once you've downloaded/installed Naomi and its dependencies, you'll soon able to use it, but first, add your crendencial by
-launching theses commands:
+Once you've downloaded/installed Naomi and its dependencies, you'll soon able to use it, but first, create a configuration by launching Populate.py:
 
-`cd naomi`
+`[~]$ cd Naomi
 
 then:
 
-`python2 populate.py`
+`[~/Naomi]$ ./Populate.py`
 
-This program will guide you by creating a profile to use Naomi.
+This program will help you through creating a profile (Populate will run automatically if you run Naomi without a ~/.naomi/profile.yml file).
 
-then setup manually this file, adding others really importants things like:
+There may be additional options you have to set up manually, adding really importants things like:
 
 * [Personnal informations](https://github.com/NaomiProject/Naomi/wiki/Personal-profile-setup)
 * [Speech To Text](https://github.com/NaomiProject/Naomi/wiki/Speech-To-Text-setup) 
 * [Text To Speech](https://github.com/NaomiProject/Naomi/wiki/Text-To-Speech-setup) 
 * [Audio engine](https://github.com/NaomiProject/Naomi/wiki/Audio-setup)
 
-Then you can refers to the [profile.yml explanation](https://github.com/NaomiProject/Naomi/wiki/Example-profile.yml-Explained) to customize Naomi.
-  
+Then you can refer to the [profile.yml explanation](https://github.com/NaomiProject/Naomi/wiki/Example-profile.yml-Explained) to customize Naomi.
