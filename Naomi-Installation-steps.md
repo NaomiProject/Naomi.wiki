@@ -27,7 +27,7 @@
 
 Once you've downloaded/installed Naomi and its dependencies, you'll soon able to use it, but first, create a configuration by launching Populate.py:
 
-`[~]$ cd Naomi
+`[~]$ cd Naomi`
 
 then:
 
