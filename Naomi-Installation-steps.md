@@ -20,7 +20,7 @@
 
 **Need help ? come talk on [our Discord server](https://discord.gg/cVMrAbj)**
 
-## Image installation (comming soon 😉) 
+## Image installation (coming soon 😉) 
 
 
 ## Running Naomi
