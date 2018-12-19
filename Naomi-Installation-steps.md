@@ -12,7 +12,7 @@
 
 1. ```sudo apt update``` 
 2. ```sudo apt upgrade```
-3. ```sudo apt install git nano python-pip python-pyaudio python3-pyaudio gettext```
+3. ```sudo apt install git python-pip gettext portaudio19-dev libasound2-dev```
 4. ```git clone -b naomi-dev https://github.com/NaomiProject/Naomi.git```
 5. ```cd Naomi```
 6. ```sudo pip install -r python_requirements.txt ```
